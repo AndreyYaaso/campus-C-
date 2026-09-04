@@ -6,6 +6,6 @@ class Program
     {
         Console.WriteLine("What is your name?");
         string? name = Console.ReadLine();
-        Console.WriteLine("hello, " + name + "!");
+        Console.WriteLine("Welcome, " + name + "!");
     }
 }

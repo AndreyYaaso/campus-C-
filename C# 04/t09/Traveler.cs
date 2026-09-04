@@ -23,24 +23,18 @@
 
         public string GetLocation()
         {
-            // return char.ToUpper(currentLocation[0]) + currentLocation.Substring(1); legacy так называемое
-            
-            string big_letter = "";
-            big_letter = currentLocation.ToUpper();
-            string complete_str = big_letter[0] + currentLocation[1..];
-
-            return complete_str;
+            return char.ToUpper(currentLocation[0]) + currentLocation.Substring(1);   
+            //спочатку беремо перший символ та робим верхній регістор
+            //потім беремо залишок через substring, та виводимо все з 1-го
+            //та потім через конкатенацію все робимо 
         }
 
         ///list rofsl t06
         public void AddCity(string city)
         {
-            string big_letter = "";
-            big_letter = city.ToUpper();
-            string complete_str = big_letter[0] + city[1..];
-
-            route.Add(complete_str);
+            route.Add(char.ToUpper(city[0]) + city.Substring(1));
         }
+
         public string GetRoute()
         {
             return string.Join(" -> ", route);
@@ -53,16 +47,15 @@
         }
         
         ///t08
-        void ClearRoute()
+        public void ClearRoute()
         {
             route.Clear();
         }
 
         ///t09
-        int GetStopCount()
+        public int GetStopCount()
         {
-            return route.Count();
+            return route.Count;
         }
-
     }
 }
