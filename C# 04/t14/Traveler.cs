@@ -80,9 +80,16 @@
         }
 
         ///t13
-        string GetNextStop()
+        public string GetNextStop()
         {
-            return route[0];
+            if (route.Count == 0)
+            {
+                return null!;
+            }
+            else
+            {
+                return route[0];                
+            }
         }
 
         ///t14
@@ -93,5 +100,6 @@
                 return route[index];
             }
         }
+
     }
 }

@@ -32,7 +32,14 @@
         ///list rofsl t06
         public void AddCity(string city)
         {
-            route.Add(char.ToUpper(city[0]) + city.Substring(1));
+            if (city == "" || city is null)
+            {
+                throw new ArgumentException("wrong data");
+            }
+            else
+            {
+                route.Add(char.ToUpper(city[0]) + city.Substring(1));                
+            }
         }
 
         public string GetRoute()
@@ -67,7 +74,7 @@
         }
 
         ///t11
-        void SortRoute()
+        public void SortRoute()
         {
             route.Sort();
         }
@@ -80,9 +87,16 @@
         }
 
         ///t13
-        string GetNextStop()
+        public string GetNextStop()
         {
-            return route[0];
+            if (route.Count == 0)
+            {
+                return null!;
+            }
+            else
+            {
+                return route[0];                
+            }
         }
 
         ///t14
@@ -95,7 +109,7 @@
         }
 
         ///t15
-        public static bool operator ==(Traveler a, Traveler b)
+                public static bool operator ==(Traveler a, Traveler b)
         {
             if (a is null && b is null)
             {
@@ -113,24 +127,13 @@
 
         public static bool operator !=(Traveler a, Traveler b)
         {
-            if (a is null && b is null)
-            {
-                return false;
-            }
-            else if (a is null || b is null)
-            {
-                return true;
-            }
-            else
-            {
-                return a.name != b.name || a.currentLocation != b.currentLocation;
-            }
+            return!(a==b); ///спочатку дублявав, але тут можно зробити легше 
         }
 
-        public override bool Equals(object obj)
+        public override bool Equals(object? obj)
         {
-            Traveler other = obj as Traveler;
-            if (other == null)
+            Traveler? other = obj as Traveler;
+            if (other is null)
             {
                 return false;
             }
@@ -145,17 +148,9 @@
         ///t16
         public object Clone()
         {
-            var clone = (Traveler)this.MemberwiseClone();
-
-            if (route is null)
-            {
-                clone.route = null;
-            }
-            else
-            {
-                clone.route = new List<string>(route);
-            }
+            var clone = (Traveler)this.MemberwiseClone(); //копіюємо поверхово
+            clone.route = new List<string>(route); //копіюємо deep
             return clone;
-		}
+        }
     }
 }

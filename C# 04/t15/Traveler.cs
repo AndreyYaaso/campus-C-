@@ -69,7 +69,7 @@
         ///t11
         public void SortRoute()
         {
-            return route.Count;
+            route.Sort();
         }
 
         ///t12
@@ -80,9 +80,16 @@
         }
 
         ///t13
-        string GetNextStop()
+        public string GetNextStop()
         {
-            return route[0];
+            if (route.Count == 0)
+            {
+                return null!;
+            }
+            else
+            {
+                return route[0];                
+            }
         }
 
         ///t14
@@ -113,24 +120,13 @@
 
         public static bool operator !=(Traveler a, Traveler b)
         {
-            if (a is null && b is null)
-            {
-                return false;
-            }
-            else if (a is null || b is null)
-            {
-                return true;
-            }
-            else
-            {
-                return a.name != b.name || a.currentLocation != b.currentLocation;
-            }
+            return!(a==b); ///спочатку дублявав, але тут можно зробити легше 
         }
 
-        public override bool Equals(object obj)
+        public override bool Equals(object? obj)
         {
-            Traveler other = obj as Traveler;
-            if (other == null)
+            Traveler? other = obj as Traveler;
+            if (other is null)
             {
                 return false;
             }
