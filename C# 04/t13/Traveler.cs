@@ -16,17 +16,19 @@
         }
 
         ///location t05
+        ///location t05
         public void SetLocation(string location)
         {
+            location = char.ToUpper(location[0]) + location.Substring(1); 
+            //спочатку беремо перший символ та робим верхній регістор
+            //потім беремо залишок через substring, та виводимо все з 1-го
+            //та потім через конкатенацію все робимо
             currentLocation = location;
         }
 
         public string GetLocation()
         {
-            return char.ToUpper(currentLocation[0]) + currentLocation.Substring(1);   
-            //спочатку беремо перший символ та робим верхній регістор
-            //потім беремо залишок через substring, та виводимо все з 1-го
-            //та потім через конкатенацію все робимо 
+            return currentLocation;
         }
 
         ///list rofsl t06
