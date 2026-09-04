@@ -1,0 +1,4 @@
+C:\Users\YAA\Desktop\C#\t05\obj\Debug\net10.0\t05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YAA\Desktop\C#\t05\obj\Debug\net10.0\t05.AssemblyInfoInputs.cache
+C:\Users\YAA\Desktop\C#\t05\obj\Debug\net10.0\t05.AssemblyInfo.cs
+C:\Users\YAA\Desktop\C#\t05\obj\Debug\net10.0\t05.csproj.CoreCompileInputs.cache
