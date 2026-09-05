@@ -1,4 +1,6 @@
-﻿namespace Travelling
+﻿using System.Net.NetworkInformation;
+
+namespace Travelling
 {
     class Traveler{
         private string name;
@@ -39,7 +41,14 @@
 
         public string GetRoute()
         {
-            return string.Join(" -> ", route);
+            string result = "";
+            for (int i = 0; i < route.Count; i++)
+            {
+                result += route[i];
+                if (i < route.Count - 1)
+                    result += " -> ";
+            }
+            return result;
         } 
 
         ///t07
@@ -97,11 +106,7 @@
         ///t14
         public string this[int index] 
         {
-            get
-            {
-                return route[index];
-            }
-        }
-
+            get => route[index];
+        }      
     }
 }

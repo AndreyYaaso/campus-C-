@@ -2,7 +2,7 @@
 {
     class Traveler{
         private string name;
-        private string currentLocation;
+        private string currentLocation = "";
 
         private List<string> route = new List<string>();
 
@@ -40,7 +40,14 @@
 
         public string GetRoute()
         {
-            return string.Join(" -> ", route);
+            string result = "";
+            for (int i = 0; i < route.Count; i++)
+            {
+                result += route[i];
+                if (i < route.Count - 1)
+                    result += " -> ";
+            }
+            return result;
         } 
     }
 }

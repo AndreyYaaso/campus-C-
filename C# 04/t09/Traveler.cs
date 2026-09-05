@@ -39,7 +39,14 @@
 
         public string GetRoute()
         {
-            return string.Join(" -> ", route);
+            string result = "";
+            for (int i = 0; i < route.Count; i++)
+            {
+                result += route[i];
+                if (i < route.Count - 1)
+                    result += " -> ";
+            }
+            return result;
         } 
 
         ///t07
