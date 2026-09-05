@@ -2,7 +2,7 @@
 {
     class SquareClass
     {
-        static int Square(int number)
+        public static int Square(int number)
         {
             return number * number;
         }

@@ -1,4 +1,5 @@
-﻿namespace Travelling{
+﻿namespace Travelling
+{
     class Traveler{
         private string name;
         private string currentLocation = "";
@@ -15,7 +16,6 @@
             return name;
         }
 
-        ///location t05
         ///location t05
         public void SetLocation(string location)
         {

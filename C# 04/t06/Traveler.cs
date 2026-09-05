@@ -1,7 +1,8 @@
-﻿namespace Travelling{
+﻿namespace Travelling
+{
     class Traveler{
         private string name;
-        private string currentLocation = "";
+        private string currentLocation;
 
         private List<string> route = new List<string>();
 
@@ -33,6 +34,7 @@
         ///list rofsl t06
         public void AddCity(string city)
         {
+            
             route.Add(char.ToUpper(city[0]) + city.Substring(1));
         }
 

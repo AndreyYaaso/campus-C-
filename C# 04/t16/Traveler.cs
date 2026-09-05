@@ -1,4 +1,5 @@
-﻿namespace Travelling{
+﻿namespace Travelling
+{
     class Traveler : ICloneable{
         private string name;
         private string currentLocation = "";
