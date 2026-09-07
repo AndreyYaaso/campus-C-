@@ -25,8 +25,7 @@
             //МОЖЕ І НЕ ЛЕГАСІ А, ОВЕРІНЖЕНЕРІНГ ЯКИЙ БУДЕ ТУТ 
             // bool isspace = false;
             // string result = "";
-            
-            // for (int i = 0; i < location.Length; i++)
+            //     for (int i = 0; i < location.Length; i++)
             // {
             //     if (char.IsLetter(location[i]) && isspace == false)
             //     {
@@ -55,12 +54,12 @@
             //     }
             // }
             // string final_result = "";
-            // for(int i = 0;i < result.Length; i++)
+            // if (!char.IsLetter(result[result.Length - 1]))
             // {
-            //     if (i == result.Length - 1 && !char.IsLetter(location[i]))
-            //     {
-            //         final_result = result.Remove(result.Length - 1);
-            //     }
+            //     final_result = result.Remove(result.Length - 1);
+            // }
+            // else
+            // {
             //     final_result = result;
             // }
 
