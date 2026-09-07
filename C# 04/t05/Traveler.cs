@@ -22,11 +22,11 @@
             //та потім через конкатенацію все робимо
 
             //МОЖЕ І НЕ ЛЕГАСІ А, ОВЕРІНЖЕНЕРІНГ ЯКИЙ БУДЕ ТУТ 
-            if (location == null)
-            {
-                Console.WriteLine("invalid data");
-                return;
-            }
+            // if (location == null)
+            // {
+            //     Console.WriteLine("invalid data");
+            //     return;
+            // }
             // bool isspace = false;
             // string result = "";
             // for (int i = 0; i < location.Length; i++)
@@ -80,13 +80,6 @@
         public string GetLocation()
         {
             return currentLocation;
-        }
-
-        static void Main(string[] args)
-        {
-            Traveler test = new Traveler("asd");
-            test.SetLocation("  -big--b   aby-- -jo   ra--");
-            Console.WriteLine(test.currentLocation);
         }
     }
 }
