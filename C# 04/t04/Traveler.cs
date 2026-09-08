@@ -1,6 +1,6 @@
 ﻿namespace Travelling
 {
-    class Traveler{
+    public class Traveler{
         private string name;
         public Traveler(string name)
         {

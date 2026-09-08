@@ -1,6 +1,6 @@
 ﻿namespace SquareNamespace
 {
-    class SquareClass
+    public class SquareClass
     {
         public static int Square(int number)
         {

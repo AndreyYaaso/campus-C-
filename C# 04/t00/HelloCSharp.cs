@@ -1,6 +1,6 @@
 ﻿namespace t00;
 
-class Program
+public class Program
 {
     static void Main(string[] args)
     {
