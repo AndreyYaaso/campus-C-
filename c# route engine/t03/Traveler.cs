@@ -56,12 +56,6 @@
             routeManager.Clear();
         }
 
-        ///t09
-        public int GetStopCount()
-        {
-            return routeManager.Count;
-        }
-
         ///t15
         public static bool operator ==(Traveler a, Traveler b)
         {
@@ -98,23 +92,5 @@
         {
             return HashCode.Combine(name, currentLocation);
         }
-
-        static void Main()
-        {
-            Traveler traveler = new Traveler("Alice");
-
-            traveler.AddCity("Berlin");
-
-            traveler.AddCity("Paris");
-
-            // Output: Berlin -> Paris
-
-            Console.WriteLine(traveler.GetRoute());
-            traveler.ClearRoute();
-            Console.WriteLine("ocistka");
-            Console.WriteLine(traveler.GetRoute());
-
-        }
-
     }
 }
