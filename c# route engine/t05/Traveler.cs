@@ -240,7 +240,6 @@ namespace Travelling
 
         }
 
-
         public static Traveler LoadFromFile(string filePath)
         {
             string fileName = filePath;

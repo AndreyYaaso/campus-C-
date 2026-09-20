@@ -239,20 +239,6 @@ namespace Travelling
             File.WriteAllText(fileName, jsonString);
 
         }
-
-        static void Main()
-        {
-            Traveler traveler = new Traveler("Alice");
-
-            traveler.SetLocation("Kyiv");
-
-            traveler.AddCity("Lviv");
-
-            traveler.AddCity("Warsaw");
-
-            traveler.SaveToFile("traveler.json");
-        }
-
     }
 
 }
