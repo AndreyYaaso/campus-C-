@@ -26,6 +26,7 @@
 public class CityGraph
 {
     private Dictionary<string, List<TEdge>> adjacencyList;
+    private List<string> printList = new List<string>();
 
     public CityGraph()
     {
@@ -51,6 +52,7 @@ public class CityGraph
                 test.adjacencyList.Add(citytocity[0], edgim);
             }
             edgim.Add(new TEdge(citytocity[1], converted_distance));
+            test.printList.Add(citytocity[0] + "-" + citytocity[1] + "," + converted_distance);
 
             //тут друге
             if (!test.adjacencyList.TryGetValue(citytocity[1], out List<TEdge> edgim2))
@@ -59,6 +61,8 @@ public class CityGraph
                 test.adjacencyList.Add(citytocity[1], edgim2);
             }
             edgim2.Add(new TEdge(citytocity[0], converted_distance));
+            test.printList.Add(citytocity[1] + "-" + citytocity[0] + "," + converted_distance);
+
         }
         return test;
     }
@@ -66,22 +70,8 @@ public class CityGraph
     public override string ToString()
     {
         string str = "";
+        str += string.Join("\n", printList);
 
-
-        foreach (var (key, val) in adjacencyList)  // раскладываем объект на свойства
-        {
-
-            foreach (var test in val)
-            {
-                Console.WriteLine($"{key}-{test.City},{test.Distance}");
-
-            }
-        }
         return str;
-    }
-    static void Main()
-    {
-        CityGraph graph = CityGraph.LoadFromFile("map.txt");
-        Console.WriteLine(graph);
     }
 }
