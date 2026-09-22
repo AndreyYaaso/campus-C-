@@ -1,0 +1,5 @@
+C:\Users\YAA\Desktop\campus\c# route engine\t10\obj\Release\net10.0\win-x64\t10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YAA\Desktop\campus\c# route engine\t10\obj\Release\net10.0\win-x64\t10.AssemblyInfoInputs.cache
+C:\Users\YAA\Desktop\campus\c# route engine\t10\obj\Release\net10.0\win-x64\t10.AssemblyInfo.cs
+C:\Users\YAA\Desktop\campus\c# route engine\t10\obj\Release\net10.0\win-x64\t10.csproj.CoreCompileInputs.cache
+C:\Users\YAA\Desktop\campus\c# route engine\t10\obj\Release\net10.0\win-x64\t10.sourcelink.json
