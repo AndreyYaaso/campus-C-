@@ -1,7 +1,4 @@
-﻿
-using System.ComponentModel.DataAnnotations;
-
-public class TEdge
+﻿public class TEdge
 {
     private string city;
     private int distance;
@@ -78,7 +75,7 @@ public class CityGraph
         return str;
     }
 
-    List<string> FindShortestPath(string from, string to)
+    public List<string> FindShortestPath(string from, string to)
     {
         Dictionary<string, int> cities = new Dictionary<string, int>();
         Dictionary<string, bool> visited = new Dictionary<string, bool>();
@@ -110,7 +107,7 @@ public class CityGraph
             }
             if (current == null)
             {
-                break;
+                break; //фиксануть 
             }
             visited[current] = true;
 
