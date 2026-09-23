@@ -1,4 +1,6 @@
 ﻿
+using System.ComponentModel.DataAnnotations;
+
 public class TEdge
 {
     private string city;
@@ -78,58 +80,68 @@ public class CityGraph
 
     List<string> FindShortestPath(string from, string to)
     {
-        int vertices = adjacencyList.Count();
-        int[] total_distance = new int[vertices];
-        bool[] passed = new bool[vertices]; //для д-ікстри треба позначати що пройшли
+        Dictionary<string, int> cities = new Dictionary<string, int>();
+        Dictionary<string, bool> visited = new Dictionary<string, bool>();
+        Dictionary<string, string> previous = new Dictionary<string, string>();
+        List<string> whole_path = new List<string>();
 
-
-        for (int i = 0; i < vertices; i++)
+        foreach (var city in adjacencyList.Keys)
         {
-            total_distance[i] = int.MaxValue;
-            passed[i] = false;
+            cities[city] = int.MaxValue;
+        }
+        foreach (var city in adjacencyList.Keys)
+        {
+            visited[city] = false;
         }
 
-        total_distance[adjacencyList.Keys.ToList().IndexOf(from)] = 0; //робимо місту дістанцію 0
-
-
-        string[] previous = new int[vertices];
-        // for (int i = 0; i < vertices; i++)
-        // {
-        //     previous[i] = -1;
-        // }
-
-
-        for (int count = 0; count < vertices - 1; count++)
+        cities[from] = 0;
+        ///
+        for (int i = 0; i < cities.Values.Count; i++)
         {
-
-            int min = int.MaxValue;
-            int minindx = -1;
-            for (int i = 0; i < vertices; i++)
+            int min_dist = int.MaxValue;
+            string current = null;
+            foreach (var (city, distance) in cities)
             {
-                if (passed[i] == false && total_distance[i] < min)
+                if (visited[city] == false && distance < min_dist)
                 {
-                    min = total_distance[i];
-                    minindx = i;
+                    min_dist = distance;
+                    current = city;
                 }
             }
-
-            passed[minindx] = true;
-            string passed_city = adjacencyList.Keys.ElementAt(minindx);
-
-            foreach (var another in adjacencyList[passed_city])
+            if (current == null)
             {
-                Console.WriteLine(another);
-                previous.add(another);
+                break;
             }
+            visited[current] = true;
 
-            return previous;
+            ///
+            if (cities.ContainsKey(current))
+            {
+                foreach (var aItem in adjacencyList[current])
+                {
+                    string aCit = aItem.City;
+                    int aDist = aItem.Distance;
 
+                    if (cities[current] + aDist < cities[aCit])
+                    {
+                        cities[aCit] = cities[current] + aDist;
+                        previous[aCit] = current;
+                    }
+                }
+            }
         }
-    }
 
-    static void Main()
-    {
-        CityGraph graph = CityGraph.LoadFromFile("map.txt");
-        Console.WriteLine(graph);
+        string curr = to;
+        while (curr != from)
+        {
+            whole_path.Add(curr);
+            curr = previous[curr];
+        }
+        whole_path.Add(from);
+        whole_path.Reverse();
+
+
+
+        return whole_path;
     }
 }
