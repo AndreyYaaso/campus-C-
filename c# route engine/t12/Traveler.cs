@@ -260,7 +260,7 @@ namespace Travelling
         }
 
 
-        bool PlanRouteTo(string destination, CityGraph map)
+        public bool PlanRouteTo(string destination, CityGraph map)
         {
             if (!(GetLocation() is null) || !(GetLocation() == ""))
             {

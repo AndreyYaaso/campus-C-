@@ -156,14 +156,11 @@
                         {
                             total += element.Distance;
                         }
-                        else
-                        {
-                            return 0;
-                        }
                     }
                 }
             }
             return total;
         }
+
     }
 }

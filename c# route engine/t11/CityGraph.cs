@@ -154,13 +154,23 @@ public class CityGraph
                     {
                         total += element.Distance;
                     }
-                    else
-                    {
-                        return 0;
-                    }
                 }
             }
         }
         return total;
     }
+
+    static void Main()
+    {
+        CityGraph g = CityGraph.LoadFromFile("map.txt");
+
+        var path1 = new List<string> { "Kyiv", "Lviv", "Warsaw" };
+
+        int d1 = g.GetPathDistance(path1);
+
+
+        Console.WriteLine($"Distance: {d1}");
+    }
+
+
 }
