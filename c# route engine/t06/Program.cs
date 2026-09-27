@@ -12,7 +12,7 @@
 
                 Console.WriteLine(traveler.ToString());
             }
-            catch (Exception ex)
+            catch (FileNotFoundException ex)
             {
                 Console.WriteLine("File doesn’t exist");
             }

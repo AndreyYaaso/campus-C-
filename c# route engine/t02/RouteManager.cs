@@ -1,26 +1,30 @@
-﻿public class RouteManager<T>
+﻿namespace Travelling
 {
-
-    private List<T> routeManager = new List<T>();
-
-    public void AddItem(T item)
+    public class RouteManager<T>
     {
-        routeManager.Add(item);
-    }
 
-    public void Clear()
-    {
-        routeManager.Clear();
-    }
+        private List<T> routeManager = new List<T>();
 
-    public int Count
-    {
-        get { return routeManager.Count; }
-    }
+        public void AddItem(T item)
+        {
+            routeManager.Add(item);
+        }
 
-    public string ToString()
-    {
-        return string.Join(" -> ", routeManager);
+        public void Clear()
+        {
+            routeManager.Clear();
+        }
+
+        public int Count
+        {
+            get { return routeManager.Count; }
+        }
+
+        public override string ToString()
+        {
+            return string.Join(" -> ", routeManager);
+        }
+
     }
 
 }
