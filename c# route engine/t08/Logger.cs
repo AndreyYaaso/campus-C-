@@ -1,21 +1,24 @@
-﻿
-public class Logger<T>
+﻿namespace Travelling
 {
-    private List<T> ourfile = new List<T>();
 
-    public void Add(T entry)
+    public class Logger<T>
     {
-        ourfile.Add(entry);
-    }
+        private List<T> ourfile = new List<T>();
 
-    public void Flush(string filePath)
-    {
-        foreach (T item in ourfile)
+        public void Add(T entry)
         {
-            File.AppendAllText(filePath, item.ToString());
-            File.AppendAllText(filePath, "\n");
+            ourfile.Add(entry);
         }
-        ourfile.Clear();
-    }
 
+        public void Flush(string filePath)
+        {
+            foreach (T item in ourfile)
+            {
+                File.AppendAllText(filePath, item.ToString());
+                File.AppendAllText(filePath, "\n");
+            }
+            ourfile.Clear();
+        }
+
+    }
 }

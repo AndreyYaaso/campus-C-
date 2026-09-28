@@ -59,7 +59,7 @@ namespace Travelling
         [JsonPropertyName("currentLocation")]
         [JsonInclude]
 
-        private string currentLocation = "";
+        private string currentLocation;
 
         [JsonPropertyName("route")]
         [JsonConverter(typeof(onelinemassiveconverter))]
@@ -80,11 +80,19 @@ namespace Travelling
         ///location t05
         public void SetLocation(string location)
         {
-            location = char.ToUpper(location[0]) + location.Substring(1);
-            //спочатку беремо перший символ та робим верхній регістор
-            //потім беремо залишок через substring, та виводимо все з 1-го
-            //та потім через конкатенацію все робимо
-            currentLocation = location;
+            if (location == "")
+            {
+                location = null;
+                currentLocation = location;
+            }
+            else
+            {
+                location = char.ToUpper(location[0]) + location.Substring(1);
+                //спочатку беремо перший символ та робим верхній регістор
+                //потім беремо залишок через substring, та виводимо все з 1-го
+                //та потім через конкатенацію все робимо
+                currentLocation = location;
+            }
         }
 
         public string GetLocation()
@@ -249,5 +257,4 @@ namespace Travelling
             return test;
         }
     }
-
 }
