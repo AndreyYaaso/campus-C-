@@ -40,7 +40,7 @@
         {
             if (!File.Exists(filePath))
             {
-                return 1;
+                throw new FileNotFoundException();
             }
 
             CityGraph test = new CityGraph();
@@ -48,27 +48,32 @@
 
             foreach (var line in lines)
             {
+                if (String.IsNullOrWhiteSpace(line))
+                {
+                    continue;
+                }
+
                 string[] distance = line.Split(',');
                 string[] citytocity = distance[0].Split('-'); //города делим
                 int converted_distance = int.Parse(distance[1]);
 
                 //ну тут першє місто
-                if (!test.adjacencyList.TryGetValue(citytocity[0], out List<TEdge> edgim))
+                if (!test.adjacencyList.TryGetValue(citytocity[0].Trim(), out List<TEdge> edgim))
                 {
                     edgim = new List<TEdge>();
-                    test.adjacencyList.Add(citytocity[0], edgim);
+                    test.adjacencyList.Add(citytocity[0].Trim(), edgim);
                 }
-                edgim.Add(new TEdge(citytocity[1], converted_distance));
-                test.printList.Add(citytocity[0] + "-" + citytocity[1] + "," + converted_distance);
+                edgim.Add(new TEdge(citytocity[1].Trim(), converted_distance));
+                test.printList.Add(citytocity[0].Trim() + "-" + citytocity[1].Trim() + "," + converted_distance);
 
                 //тут друге
-                if (!test.adjacencyList.TryGetValue(citytocity[1], out List<TEdge> edgim2))
+                if (!test.adjacencyList.TryGetValue(citytocity[1].Trim(), out List<TEdge> edgim2))
                 {
                     edgim2 = new List<TEdge>();
-                    test.adjacencyList.Add(citytocity[1], edgim2);
+                    test.adjacencyList.Add(citytocity[1].Trim(), edgim2);
                 }
-                edgim2.Add(new TEdge(citytocity[0], converted_distance));
-                test.printList.Add(citytocity[1] + "-" + citytocity[0] + "," + converted_distance);
+                edgim2.Add(new TEdge(citytocity[0].Trim(), converted_distance));
+                test.printList.Add(citytocity[1].Trim() + "-" + citytocity[0].Trim() + "," + converted_distance);
 
             }
             return test;
