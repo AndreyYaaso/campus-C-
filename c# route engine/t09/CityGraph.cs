@@ -38,10 +38,6 @@
 
         public static CityGraph LoadFromFile(string filePath)
         {
-            if (!File.Exists(filePath))
-            {
-                throw new FileNotFoundException();
-            }
 
             CityGraph test = new CityGraph();
             var lines = File.ReadAllLines(filePath);

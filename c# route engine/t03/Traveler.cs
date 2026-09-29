@@ -3,7 +3,7 @@
     public class Traveler
     {
         private string name;
-        private string currentLocation = "";
+        private string currentLocation;
 
         private RouteManager<string> routeManager = new RouteManager<string>();
 

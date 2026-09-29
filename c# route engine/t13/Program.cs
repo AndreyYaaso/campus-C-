@@ -1,7 +1,4 @@
-﻿using System.Runtime.InteropServices;
-using System.Security.Authentication;
-
-namespace Travelling
+﻿namespace Travelling
 {
 
     class Program
@@ -46,10 +43,18 @@ namespace Travelling
             Console.WriteLine(traveler);
 
             List<string> width_path = new List<string>(graph.FindShortestPath(location, destination));
-            Console.WriteLine("Total distance: " + graph.GetPathDistance(width_path) + " km");
 
-            logger.Add("Traveler " + traveler.GetName() + " planned route " + traveler.GetRoute());
-            logger.Flush("log.txt");
+            if (traveler.PlanRouteTo(destination, graph) == false)
+            {
+                Console.WriteLine("No route to find!");
+                return;
+            }
+            else
+            {
+                Console.WriteLine("Total distance: " + graph.GetPathDistance(width_path) + " km");
+                logger.Add("Traveler " + traveler.GetName() + " planned route " + traveler.GetRoute());
+                logger.Flush("log.txt");
+            }
         }
     }
 }

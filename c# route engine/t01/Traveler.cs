@@ -3,7 +3,7 @@
     public class Traveler : ICloneable
     {
         private string name;
-        private string currentLocation = "";
+        private string currentLocation;
 
         private List<string> route = new List<string>();
 

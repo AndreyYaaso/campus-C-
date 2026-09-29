@@ -58,7 +58,7 @@ namespace Travelling
         [JsonPropertyName("currentLocation")]
         [JsonInclude]
 
-        private string currentLocation = "";
+        private string currentLocation;
 
         [JsonPropertyName("route")]
         [JsonConverter(typeof(onelinemassiveconverter))]
@@ -270,7 +270,7 @@ namespace Travelling
 
         public bool PlanRouteTo(string destination, CityGraph map)
         {
-            if (!(GetLocation() is null) || !(GetLocation() == ""))
+            if (!(GetLocation() is null))
             {
                 List<string> shortestPath = map.FindShortestPath(GetLocation(), destination);
                 if (shortestPath is null || shortestPath.Count == 0)
@@ -293,7 +293,7 @@ namespace Travelling
                 }
                 else
                 {
-                    List<string> shortestPath = map.FindShortestPath(GetLocation(), destination);
+                    List<string> shortestPath = map.FindShortestPath(route[0], destination);
                     if (shortestPath is null || shortestPath.Count == 0)
                     {
                         Console.WriteLine("No route!");

@@ -1,176 +1,186 @@
-﻿public class TEdge
+﻿namespace Travelling
 {
-    private string city;
-    private int distance;
-    public TEdge(string city, int distance)
+    public class TEdge
     {
-        this.city = city;
-        this.distance = distance;
-    }
-    public string City
-    {
-        get
+        private string city;
+        private int distance;
+        public TEdge(string city, int distance)
         {
-            return city;
+            this.city = city;
+            this.distance = distance;
         }
-    }
-    public int Distance
-    {
-        get
+        public string City
         {
-            return distance;
-        }
-    }
-}
-
-public class CityGraph
-{
-    private Dictionary<string, List<TEdge>> adjacencyList;
-    private List<string> printList = new List<string>();
-
-    public CityGraph()
-    {
-        adjacencyList = new Dictionary<string, List<TEdge>>();
-    }
-
-    public static CityGraph LoadFromFile(string filePath)
-    {
-
-        CityGraph test = new CityGraph();
-        var lines = File.ReadAllLines(filePath);
-
-        foreach (var line in lines)
-        {
-            string[] distance = line.Split(',');
-            string[] citytocity = distance[0].Split('-'); //города делим
-            int converted_distance = int.Parse(distance[1]);
-
-            //ну тут першє місто
-            if (!test.adjacencyList.TryGetValue(citytocity[0], out List<TEdge> edgim))
+            get
             {
-                edgim = new List<TEdge>();
-                test.adjacencyList.Add(citytocity[0], edgim);
+                return city;
             }
-            edgim.Add(new TEdge(citytocity[1], converted_distance));
-            test.printList.Add(citytocity[0] + "-" + citytocity[1] + "," + converted_distance);
-
-            //тут друге
-            if (!test.adjacencyList.TryGetValue(citytocity[1], out List<TEdge> edgim2))
+        }
+        public int Distance
+        {
+            get
             {
-                edgim2 = new List<TEdge>();
-                test.adjacencyList.Add(citytocity[1], edgim2);
+                return distance;
             }
-            edgim2.Add(new TEdge(citytocity[0], converted_distance));
-            test.printList.Add(citytocity[1] + "-" + citytocity[0] + "," + converted_distance);
-
         }
-        return test;
     }
 
-    public override string ToString()
+    public class CityGraph
     {
-        string str = "";
-        str += string.Join("\n", printList);
+        private Dictionary<string, List<TEdge>> adjacencyList;
+        private List<string> printList = new List<string>();
 
-        return str;
-    }
-
-    public List<string> FindShortestPath(string from, string to)
-    {
-        Dictionary<string, int> cities = new Dictionary<string, int>();
-        Dictionary<string, bool> visited = new Dictionary<string, bool>();
-        Dictionary<string, string> previous = new Dictionary<string, string>();
-        List<string> whole_path = new List<string>();
-
-        foreach (var city in adjacencyList.Keys)
+        public CityGraph()
         {
-            cities[city] = int.MaxValue;
-        }
-        foreach (var city in adjacencyList.Keys)
-        {
-            visited[city] = false;
+            adjacencyList = new Dictionary<string, List<TEdge>>();
         }
 
-        cities[from] = 0;
-        ///
-        for (int i = 0; i < cities.Values.Count; i++)
+        public static CityGraph LoadFromFile(string filePath)
         {
-            int min_dist = int.MaxValue;
-            string current = null;
-            foreach (var (city, distance) in cities)
+            CityGraph test = new CityGraph();
+            var lines = File.ReadAllLines(filePath);
+
+            foreach (var line in lines)
             {
-                if (visited[city] == false && distance < min_dist)
+                if (String.IsNullOrWhiteSpace(line))
                 {
-                    min_dist = distance;
-                    current = city;
+                    continue;
                 }
-            }
-            if (current == null)
-            {
-                break;
-            }
-            visited[current] = true;
 
+                string[] distance = line.Split(',');
+                string[] citytocity = distance[0].Split('-'); //города делим
+                int converted_distance = int.Parse(distance[1]);
+
+                //ну тут першє місто
+                if (!test.adjacencyList.TryGetValue(citytocity[0].Trim(), out List<TEdge> edgim))
+                {
+                    edgim = new List<TEdge>();
+                    test.adjacencyList.Add(citytocity[0].Trim(), edgim);
+                }
+                edgim.Add(new TEdge(citytocity[1].Trim(), converted_distance));
+                test.printList.Add(citytocity[0].Trim() + "-" + citytocity[1].Trim() + "," + converted_distance);
+
+                //тут друге
+                if (!test.adjacencyList.TryGetValue(citytocity[1].Trim(), out List<TEdge> edgim2))
+                {
+                    edgim2 = new List<TEdge>();
+                    test.adjacencyList.Add(citytocity[1].Trim(), edgim2);
+                }
+                edgim2.Add(new TEdge(citytocity[0].Trim(), converted_distance));
+                test.printList.Add(citytocity[1].Trim() + "-" + citytocity[0].Trim() + "," + converted_distance);
+
+            }
+            return test;
+        }
+
+        public override string ToString()
+        {
+            string str = "";
+            str += string.Join("\n", printList);
+
+            return str;
+        }
+
+        public List<string> FindShortestPath(string from, string to)
+        {
+
+            if (!(adjacencyList.ContainsKey(from)) || !(adjacencyList.ContainsKey(to)))
+            {
+                return null!;
+            }
+
+            Dictionary<string, int> cities = new Dictionary<string, int>();
+            Dictionary<string, bool> visited = new Dictionary<string, bool>();
+            Dictionary<string, string> previous = new Dictionary<string, string>();
+            List<string> whole_path = new List<string>();
+
+            foreach (var city in adjacencyList.Keys)
+            {
+                cities[city] = int.MaxValue;
+            }
+            foreach (var city in adjacencyList.Keys)
+            {
+                visited[city] = false;
+            }
+
+            cities[from] = 0;
             ///
-            if (cities.ContainsKey(current))
+            for (int i = 0; i < cities.Values.Count; i++)
             {
-                foreach (var aItem in adjacencyList[current])
+                int min_dist = int.MaxValue;
+                string current = null;
+                foreach (var (city, distance) in cities)
                 {
-                    string aCit = aItem.City;
-                    int aDist = aItem.Distance;
-
-                    if (cities[current] + aDist < cities[aCit])
+                    if (visited[city] == false && distance < min_dist)
                     {
-                        cities[aCit] = cities[current] + aDist;
-                        previous[aCit] = current;
+                        min_dist = distance;
+                        current = city;
+                    }
+                }
+                if (current == null)
+                {
+                    break; //фиксануть 
+                }
+                visited[current] = true;
+
+                ///
+                if (cities.ContainsKey(current))
+                {
+                    foreach (var aItem in adjacencyList[current])
+                    {
+                        string aCit = aItem.City;
+                        int aDist = aItem.Distance;
+
+                        if (cities[current] >= int.MaxValue)
+                        {
+                            continue;
+                        }
+                        if (cities[current] + aDist < cities[aCit])
+                        {
+                            cities[aCit] = cities[current] + aDist;
+                            previous[aCit] = current; //записуємо щоб потів шлях восстановити
+                        }
                     }
                 }
             }
-        }
 
-        string curr = to;
-        while (curr != from)
-        {
-            whole_path.Add(curr);
-            curr = previous[curr];
-        }
-        whole_path.Add(from);
-        whole_path.Reverse();
-
-        return whole_path;
-    }
-
-    public int GetPathDistance(List<string> path)
-    {
-        int total = 0;
-        for (int i = 0; i < path.Count; i++)
-        {
-            if (adjacencyList.TryGetValue(path[i], out List<TEdge> test))
+            string curr = to;
+            if (cities[to] == int.MaxValue)
             {
+                return null!;
+            }
+            while (curr != from)
+            {
+                whole_path.Add(curr);
+                curr = previous[curr];
+            }
+            whole_path.Add(from);
+            whole_path.Reverse();
 
-                foreach (var element in test)
+
+            return whole_path;
+        }
+
+        public int GetPathDistance(List<string> path)
+        {
+
+            int total = 0;
+            for (int i = 0; i < path.Count - 1; i++)
+            {
+                if (adjacencyList.TryGetValue(path[i], out List<TEdge> test))
                 {
-                    if (element.City == path[1])
+
+                    foreach (var element in test)
                     {
-                        total += element.Distance;
+                        if (element.City == path[i + 1])
+                        {
+                            total += element.Distance;
+                        }
                     }
                 }
             }
+            return total;
         }
-        return total;
+
     }
-
-    static void Main()
-    {
-        CityGraph g = CityGraph.LoadFromFile("map.txt");
-
-        var path1 = new List<string> { "Kyiv", "Lviv", "Warsaw" };
-
-        int d1 = g.GetPathDistance(path1);
-
-
-        Console.WriteLine($"Distance: {d1}");
-    }
-
-
 }

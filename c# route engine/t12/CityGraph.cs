@@ -37,33 +37,37 @@
 
         public static CityGraph LoadFromFile(string filePath)
         {
-
             CityGraph test = new CityGraph();
             var lines = File.ReadAllLines(filePath);
 
             foreach (var line in lines)
             {
+                if (String.IsNullOrWhiteSpace(line))
+                {
+                    continue;
+                }
+
                 string[] distance = line.Split(',');
                 string[] citytocity = distance[0].Split('-'); //города делим
                 int converted_distance = int.Parse(distance[1]);
 
                 //ну тут першє місто
-                if (!test.adjacencyList.TryGetValue(citytocity[0], out List<TEdge> edgim))
+                if (!test.adjacencyList.TryGetValue(citytocity[0].Trim(), out List<TEdge> edgim))
                 {
                     edgim = new List<TEdge>();
-                    test.adjacencyList.Add(citytocity[0], edgim);
+                    test.adjacencyList.Add(citytocity[0].Trim(), edgim);
                 }
-                edgim.Add(new TEdge(citytocity[1], converted_distance));
-                test.printList.Add(citytocity[0] + "-" + citytocity[1] + "," + converted_distance);
+                edgim.Add(new TEdge(citytocity[1].Trim(), converted_distance));
+                test.printList.Add(citytocity[0].Trim() + "-" + citytocity[1].Trim() + "," + converted_distance);
 
                 //тут друге
-                if (!test.adjacencyList.TryGetValue(citytocity[1], out List<TEdge> edgim2))
+                if (!test.adjacencyList.TryGetValue(citytocity[1].Trim(), out List<TEdge> edgim2))
                 {
                     edgim2 = new List<TEdge>();
-                    test.adjacencyList.Add(citytocity[1], edgim2);
+                    test.adjacencyList.Add(citytocity[1].Trim(), edgim2);
                 }
-                edgim2.Add(new TEdge(citytocity[0], converted_distance));
-                test.printList.Add(citytocity[1] + "-" + citytocity[0] + "," + converted_distance);
+                edgim2.Add(new TEdge(citytocity[0].Trim(), converted_distance));
+                test.printList.Add(citytocity[1].Trim() + "-" + citytocity[0].Trim() + "," + converted_distance);
 
             }
             return test;
@@ -79,6 +83,12 @@
 
         public List<string> FindShortestPath(string from, string to)
         {
+
+            if (!(adjacencyList.ContainsKey(from)) || !(adjacencyList.ContainsKey(to)))
+            {
+                return null!;
+            }
+
             Dictionary<string, int> cities = new Dictionary<string, int>();
             Dictionary<string, bool> visited = new Dictionary<string, bool>();
             Dictionary<string, string> previous = new Dictionary<string, string>();
@@ -109,7 +119,7 @@
                 }
                 if (current == null)
                 {
-                    break;
+                    break; //фиксануть 
                 }
                 visited[current] = true;
 
@@ -121,16 +131,24 @@
                         string aCit = aItem.City;
                         int aDist = aItem.Distance;
 
+                        if (cities[current] >= int.MaxValue)
+                        {
+                            continue;
+                        }
                         if (cities[current] + aDist < cities[aCit])
                         {
                             cities[aCit] = cities[current] + aDist;
-                            previous[aCit] = current;
+                            previous[aCit] = current; //записуємо щоб потів шлях восстановити
                         }
                     }
                 }
             }
 
             string curr = to;
+            if (cities[to] == int.MaxValue)
+            {
+                return null!;
+            }
             while (curr != from)
             {
                 whole_path.Add(curr);
@@ -139,20 +157,22 @@
             whole_path.Add(from);
             whole_path.Reverse();
 
+
             return whole_path;
         }
 
         public int GetPathDistance(List<string> path)
         {
+
             int total = 0;
-            for (int i = 0; i < path.Count; i++)
+            for (int i = 0; i < path.Count - 1; i++)
             {
                 if (adjacencyList.TryGetValue(path[i], out List<TEdge> test))
                 {
 
                     foreach (var element in test)
                     {
-                        if (element.City == path[1])
+                        if (element.City == path[i + 1])
                         {
                             total += element.Distance;
                         }

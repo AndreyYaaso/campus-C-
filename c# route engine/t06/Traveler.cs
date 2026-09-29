@@ -57,7 +57,7 @@ namespace Travelling
         [JsonPropertyName("currentLocation")]
         [JsonInclude]
 
-        private string currentLocation = "";
+        private string currentLocation;
 
         [JsonPropertyName("route")]
         [JsonConverter(typeof(onelinemassiveconverter))]

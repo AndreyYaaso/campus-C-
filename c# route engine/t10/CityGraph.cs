@@ -1,6 +1,4 @@
-﻿using System.Security.Cryptography;
-
-namespace Travelling
+﻿namespace Travelling
 {
 
     public class TEdge
@@ -40,11 +38,6 @@ namespace Travelling
 
         public static CityGraph LoadFromFile(string filePath)
         {
-            if (!File.Exists(filePath))
-            {
-                throw new FileNotFoundException();
-            }
-
             CityGraph test = new CityGraph();
             var lines = File.ReadAllLines(filePath);
 
@@ -91,12 +84,10 @@ namespace Travelling
 
         public List<string> FindShortestPath(string from, string to)
         {
-            from = from.Trim(); //ну на всяк випадок 
-            to = to.Trim();
 
             if (!(adjacencyList.ContainsKey(from)) || !(adjacencyList.ContainsKey(to)))
             {
-                return null;
+                return null!;
             }
 
             Dictionary<string, int> cities = new Dictionary<string, int>();
@@ -157,7 +148,7 @@ namespace Travelling
             string curr = to;
             if (cities[to] == int.MaxValue)
             {
-                return null;
+                return null!;
             }
             while (curr != from)
             {
@@ -170,5 +161,6 @@ namespace Travelling
 
             return whole_path;
         }
+
     }
 }
