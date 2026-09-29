@@ -39,11 +39,6 @@
 
             Traveler traveler = new Traveler(name);
             traveler.SetLocation(location);
-            traveler.PlanRouteTo(destination, graph);
-            Console.WriteLine(traveler);
-
-            List<string> width_path = new List<string>(graph.FindShortestPath(location, destination));
-
             if (traveler.PlanRouteTo(destination, graph) == false)
             {
                 Console.WriteLine("No route to find!");
@@ -51,10 +46,14 @@
             }
             else
             {
+                traveler.PlanRouteTo(destination, graph);
+                Console.WriteLine(traveler);
+                List<string> width_path = new List<string>(graph.FindShortestPath(location, destination));
                 Console.WriteLine("Total distance: " + graph.GetPathDistance(width_path) + " km");
                 logger.Add("Traveler " + traveler.GetName() + " planned route " + traveler.GetRoute());
                 logger.Flush("log.txt");
             }
+
         }
     }
 }

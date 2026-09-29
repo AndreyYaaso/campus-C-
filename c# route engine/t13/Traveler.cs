@@ -275,7 +275,6 @@ namespace Travelling
                 List<string> shortestPath = map.FindShortestPath(GetLocation(), destination);
                 if (shortestPath is null || shortestPath.Count == 0)
                 {
-                    Console.WriteLine("No route!");
                     return false;
                 }
                 else
@@ -288,7 +287,6 @@ namespace Travelling
             {
                 if (route.Count == 0 || route[0] is null)
                 {
-                    Console.WriteLine("No route!");
                     return false;
                 }
                 else
@@ -296,7 +294,6 @@ namespace Travelling
                     List<string> shortestPath = map.FindShortestPath(route[0], destination);
                     if (shortestPath is null || shortestPath.Count == 0)
                     {
-                        Console.WriteLine("No route!");
                         return false;
                     }
                     else
