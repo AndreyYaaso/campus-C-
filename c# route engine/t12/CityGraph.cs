@@ -84,6 +84,11 @@
         public List<string> FindShortestPath(string from, string to)
         {
 
+            from = from[0].ToString().ToUpper() + from.Substring(1);
+            from = from.Trim();
+            to = to[0].ToString().ToUpper() + to.Substring(1);
+            to = to.Trim();
+
             if (!(adjacencyList.ContainsKey(from)) || !(adjacencyList.ContainsKey(to)))
             {
                 return null!;
@@ -181,6 +186,5 @@
             }
             return total;
         }
-
     }
 }
