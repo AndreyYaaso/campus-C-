@@ -92,5 +92,6 @@
         {
             return HashCode.Combine(name, currentLocation);
         }
+
     }
 }

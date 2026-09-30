@@ -247,7 +247,6 @@ namespace Travelling
             File.WriteAllText(fileName, jsonString);
 
         }
-
     }
 
 }

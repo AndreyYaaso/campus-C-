@@ -165,6 +165,5 @@
         {
             return ("Traveler: " + GetName() + " | Location: " + GetLocation() + " | Route: " + GetRoute());
         }
-
     }
 }
