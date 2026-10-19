@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MissionControl",
+    "\\MissionControl\\gui",
+    "\\MissionControl\\gui\\gui"
+  ],
+  "SelectedNode": "\\MissionControl\\gui\\gui\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
