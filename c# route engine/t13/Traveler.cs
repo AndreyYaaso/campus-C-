@@ -304,5 +304,10 @@ namespace Travelling
                 }
             }
         }
+        static void Main()
+        {
+            Traveler traveler = new Traveler("sda");
+            Traveler.LoadFromFile("traveler.json");
+        }
     }
 }
