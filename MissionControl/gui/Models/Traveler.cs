@@ -83,7 +83,7 @@ namespace Travelling
         ///location t05
         public void SetLocation(string location)
         {
-            if (location == "")
+            if (string.IsNullOrEmpty(location))
             {
                 location = null;
                 currentLocation = location;

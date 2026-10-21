@@ -1,186 +1,184 @@
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\gui.exe
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\gui.deps.json
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\gui.runtimeconfig.json
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\gui.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\gui.pdb
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Base.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Controls.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.DesignerSupport.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Dialogs.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Markup.Xaml.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Markup.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Metal.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.MicroCom.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.OpenGL.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Vulkan.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Desktop.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Fonts.Inter.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.FreeDesktop.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.FreeDesktop.AtSpi.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.HarfBuzz.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Native.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Remote.Protocol.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Skia.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Themes.Fluent.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Win32.Automation.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.Win32.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Avalonia.X11.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\AvaloniaUI.DiagnosticsSupport.Avalonia.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\CommunityToolkit.Mvvm.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\HarfBuzzSharp.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\MicroCom.Runtime.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Microsoft.IO.RecyclableMemoryStream.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\SkiaSharp.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\Tmds.DBus.Protocol.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-arm64\native\av_libglesv2.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x64\native\av_libglesv2.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x86\native\av_libglesv2.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\osx\native\libAvaloniaNative.dylib
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-loongarch64\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-loongarch64\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-riscv64\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-x86\native\libHarfBuzzSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\osx\native\libHarfBuzzSharp.dylib
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libHarfBuzzSharp.pdb
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x64\native\libHarfBuzzSharp.pdb
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x86\native\libHarfBuzzSharp.pdb
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-arm\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-arm64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-bionic-arm64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-bionic-x64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-loongarch64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-loongarch64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-riscv64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-x64\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\linux-x86\native\libSkiaSharp.so
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\osx\native\libSkiaSharp.dylib
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libSkiaSharp.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libSkiaSharp.pdb
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x64\native\libSkiaSharp.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x64\native\libSkiaSharp.pdb
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x86\native\libSkiaSharp.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\bin\Debug\net10.0\runtimes\win-x86\native\libSkiaSharp.pdb
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.csproj.AssemblyReference.cache
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\Avalonia\Resources.Inputs.cache
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\Avalonia\resources
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.GeneratedMSBuildEditorConfig.editorconfig
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.AssemblyInfoInputs.cache
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.AssemblyInfo.cs
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.csproj.CoreCompileInputs.cache
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.sourcelink.json
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.csproj.Up2Date
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\refint\gui.dll
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.pdb
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\gui.genruntimeconfig.cache
-c:\Users\YAA\Desktop\campus\MissionControl\gui\gui\obj\Debug\net10.0\ref\gui.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\gui.exe
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\gui.deps.json
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\gui.runtimeconfig.json
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\gui.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\gui.pdb
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Base.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Controls.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.DesignerSupport.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Dialogs.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Markup.Xaml.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Markup.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Metal.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.MicroCom.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.OpenGL.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Vulkan.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Desktop.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Fonts.Inter.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.FreeDesktop.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.FreeDesktop.AtSpi.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.HarfBuzz.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Native.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Remote.Protocol.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Skia.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Themes.Fluent.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Win32.Automation.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.Win32.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Avalonia.X11.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\AvaloniaUI.DiagnosticsSupport.Avalonia.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\CommunityToolkit.Mvvm.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\HarfBuzzSharp.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\MicroCom.Runtime.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Microsoft.IO.RecyclableMemoryStream.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\SkiaSharp.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\Tmds.DBus.Protocol.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-arm64\native\av_libglesv2.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x64\native\av_libglesv2.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x86\native\av_libglesv2.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\osx\native\libAvaloniaNative.dylib
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-loongarch64\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-loongarch64\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-riscv64\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-x86\native\libHarfBuzzSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\osx\native\libHarfBuzzSharp.dylib
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libHarfBuzzSharp.pdb
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x64\native\libHarfBuzzSharp.pdb
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x86\native\libHarfBuzzSharp.pdb
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-arm\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-arm64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-bionic-arm64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-bionic-x64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-loongarch64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-loongarch64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-riscv64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-x64\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\linux-x86\native\libSkiaSharp.so
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\osx\native\libSkiaSharp.dylib
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libSkiaSharp.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libSkiaSharp.pdb
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x64\native\libSkiaSharp.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x64\native\libSkiaSharp.pdb
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x86\native\libSkiaSharp.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\bin\Debug\net10.0\runtimes\win-x86\native\libSkiaSharp.pdb
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.csproj.AssemblyReference.cache
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\Avalonia\Resources.Inputs.cache
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\Avalonia\resources
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.AssemblyInfoInputs.cache
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.AssemblyInfo.cs
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.csproj.CoreCompileInputs.cache
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.sourcelink.json
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.csproj.Up2Date
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\refint\gui.dll
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.pdb
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\gui.genruntimeconfig.cache
-C:\Users\YAA\Desktop\campus\MissionControl\gui\obj\Debug\net10.0\ref\gui.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.csproj.AssemblyReference.cache
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/Avalonia/Resources.Inputs.cache
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/Avalonia/resources
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.AssemblyInfoInputs.cache
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.AssemblyInfo.cs
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.csproj.CoreCompileInputs.cache
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/refint/gui.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.pdb
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/gui
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/gui.deps.json
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/gui.runtimeconfig.json
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/gui.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/gui.pdb
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Base.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Controls.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.DesignerSupport.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Dialogs.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Markup.Xaml.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Markup.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Metal.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.MicroCom.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.OpenGL.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Vulkan.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Desktop.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Fonts.Inter.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.FreeDesktop.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.FreeDesktop.AtSpi.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.HarfBuzz.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Native.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Remote.Protocol.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Skia.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Themes.Fluent.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Win32.Automation.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.Win32.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Avalonia.X11.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/AvaloniaUI.DiagnosticsSupport.Avalonia.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/CommunityToolkit.Mvvm.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/HarfBuzzSharp.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/MicroCom.Runtime.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Microsoft.IO.RecyclableMemoryStream.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/SkiaSharp.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/Tmds.DBus.Protocol.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-arm64/native/av_libglesv2.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x64/native/av_libglesv2.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x86/native/av_libglesv2.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/osx/native/libAvaloniaNative.dylib
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-loongarch64/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-loongarch64/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-riscv64/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-x86/native/libHarfBuzzSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-arm64/native/libHarfBuzzSharp.pdb
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x64/native/libHarfBuzzSharp.pdb
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x86/native/libHarfBuzzSharp.pdb
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-arm/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-bionic-arm64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-bionic-x64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-loongarch64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-loongarch64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-riscv64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-x64/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/linux-x86/native/libSkiaSharp.so
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/osx/native/libSkiaSharp.dylib
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-arm64/native/libSkiaSharp.pdb
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x64/native/libSkiaSharp.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x64/native/libSkiaSharp.pdb
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/bin/Debug/net10.0/runtimes/win-x86/native/libSkiaSharp.pdb
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.csproj.Up2Date
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/gui.genruntimeconfig.cache
+/Users/aroslavkurmaev/Desktop/Mision control/akulyk-12415/gui/obj/Debug/net10.0/ref/gui.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\gui.exe
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\gui.deps.json
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\gui.runtimeconfig.json
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\gui.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\gui.pdb
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Base.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Controls.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.DesignerSupport.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Dialogs.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Markup.Xaml.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Markup.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Metal.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.MicroCom.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.OpenGL.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Vulkan.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Desktop.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Fonts.Inter.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.FreeDesktop.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.FreeDesktop.AtSpi.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.HarfBuzz.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Native.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Remote.Protocol.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Skia.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Themes.Fluent.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Win32.Automation.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.Win32.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Avalonia.X11.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\AvaloniaUI.DiagnosticsSupport.Avalonia.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\CommunityToolkit.Mvvm.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\HarfBuzzSharp.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\MicroCom.Runtime.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\SkiaSharp.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\Tmds.DBus.Protocol.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-arm64\native\av_libglesv2.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x64\native\av_libglesv2.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x86\native\av_libglesv2.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\osx\native\libAvaloniaNative.dylib
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-loongarch64\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-loongarch64\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-riscv64\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-x86\native\libHarfBuzzSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libHarfBuzzSharp.pdb
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x64\native\libHarfBuzzSharp.pdb
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x86\native\libHarfBuzzSharp.pdb
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-arm\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-arm64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-bionic-arm64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-bionic-x64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-loongarch64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-loongarch64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-riscv64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-x64\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\linux-x86\native\libSkiaSharp.so
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-arm64\native\libSkiaSharp.pdb
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x64\native\libSkiaSharp.pdb
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\bin\Debug\net10.0\runtimes\win-x86\native\libSkiaSharp.pdb
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.csproj.AssemblyReference.cache
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\Avalonia\Resources.Inputs.cache
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\Avalonia\resources
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.AssemblyInfoInputs.cache
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.AssemblyInfo.cs
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.csproj.CoreCompileInputs.cache
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.csproj.Up2Date
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\refint\gui.dll
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.pdb
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\gui.genruntimeconfig.cache
+C:\Users\YAA\Desktop\akulyk-12415\gui\obj\Debug\net10.0\ref\gui.dll

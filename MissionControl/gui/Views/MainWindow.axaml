@@ -3,20 +3,46 @@
         xmlns:vm="using:gui.ViewModels"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        mc:Ignorable="d" d:DesignWidth="1280" d:DesignHeight="720"
         x:Class="gui.Views.MainWindow"
         x:DataType="vm:MainViewModel"
         Icon="/Assets/avalonia-logo.ico"
-        Title="gui">
+        Title="Traveler App">
 
-    <StackPanel>
-        <TextBlock  Margin="10">Name</TextBlock>
-        <TextBox  Margin="0 5" PlaceholderText="Ivan,Petya" Name="name" />
-        <TextBlock  Margin="10">current location</TextBlock>
-        <TextBox Margin="0 5" PlaceholderText="Kharkiv,Odesa" Name="currentcity" />
+    <Design.DataContext>
+        <vm:MainViewModel/>
+    </Design.DataContext>
 
-        <Button HorizontalAlignment="Center" Content="Loadmap"></Button>
-    </StackPanel>
+    <ScrollViewer>
+        <StackPanel Margin="20" Spacing="12" MaxWidth="500">
+            <TextBlock Text="Traveler Name:"/>
+            <TextBox PlaceholderText="e.g: Andrey, Yaroslav" Name="name" />
+
+            <TextBlock Text="Current City:"/>
+            <TextBox PlaceholderText="e.g: Kharkiv, Donetsk" Name="currentCity" />
+
+            <Button Content="Load Map"
+                    Click="OnLoadMapClicked"
+                    HorizontalAlignment="Stretch"
+                    HorizontalContentAlignment="Center"
+                    Name="LoadedMap" />
+
+            <!--                     Command="{Binding PlanRouteCommand}"
+            -->
+            <TextBlock Text="Plan route:"/>
+            <TextBox PlaceholderText="e.g: Paris, Rome" Name="distinationCity"/>
 
 
+            <!-- button plan to route-->
+            <!--                    IsEnabled="{Binding IsMapLoaded}"
+            -->
+            <Button Content="Plan Route"
+                    Click="Plan_Route_create"
+                    HorizontalAlignment="Stretch"
+                    HorizontalContentAlignment="Center" />
+
+            <TextBlock Text="Result:"/>
+            <TextBlock Text="{Binding}" TextWrapping="Wrap" />
+        </StackPanel>
+    </ScrollViewer>
 </Window>

@@ -1,13 +1,36 @@
+using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
-using Avalonia.Interactivity;
-using System.Diagnostics;
+using CommunityToolkit.Mvvm.Input;
+using gui.Views;
+using Travelling;
 
-
-namespace gui.ViewModels;
-
-public partial class MainViewModel : ViewModelBase
+namespace gui.ViewModels
 {
-    [ObservableProperty]
-    public partial string Greeting { get; set; } = "Welcome to Avalonia!";
+    public partial class MainViewModel : ObservableObject
+    {
+        [ObservableProperty]
+        private string name = string.Empty;
 
+        [ObservableProperty]
+        private string currentCity = string.Empty;
+
+        [ObservableProperty]
+        private string distinationCity = string.Empty;
+
+        [ObservableProperty]
+        private bool ismapcorrect = false;
+
+        [ObservableProperty]
+        private bool isplanReady = false;
+
+        [ObservableProperty]
+        private CityGraph map;
+
+        [ObservableProperty]
+        private string info_data;
+
+        [ObservableProperty]
+        private string info_km;
+    }
 }
+

@@ -1679,11 +1679,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
+      "projectUniqueName": "C:\\Users\\YAA\\Desktop\\akulyk-12415\\gui\\gui.csproj",
       "projectName": "gui",
-      "projectPath": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
+      "projectPath": "C:\\Users\\YAA\\Desktop\\akulyk-12415\\gui\\gui.csproj",
       "packagesPath": "C:\\Users\\YAA\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\obj\\",
+      "outputPath": "C:\\Users\\YAA\\Desktop\\akulyk-12415\\gui\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
