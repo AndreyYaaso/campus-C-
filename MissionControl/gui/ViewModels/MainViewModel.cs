@@ -31,6 +31,7 @@ namespace gui.ViewModels
 
         [ObservableProperty]
         private string info_km;
+
     }
 }
 
