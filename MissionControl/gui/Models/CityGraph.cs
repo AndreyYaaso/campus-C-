@@ -78,6 +78,107 @@ namespace Travelling
             return test;
         }
 
+        public bool addelement(string first_city, string second_city, int distance)
+        {
+            first_city = char.ToUpper(first_city[0]) + first_city.Substring(1);
+            second_city = char.ToUpper(second_city[0]) + second_city.Substring(1);
+
+            if (adjacencyList.ContainsKey(first_city))
+            {
+                if (adjacencyList.TryGetValue(first_city.Trim(), out List<TEdge> edgim_kill))
+                {
+                    foreach (var test in edgim_kill)
+                    {
+                        if (test.City == second_city)
+                        {
+                            return false;
+                        }
+                    }
+                }
+            }
+            if (adjacencyList.ContainsKey(second_city))
+            {
+                if (adjacencyList.TryGetValue(second_city.Trim(), out List<TEdge> edgim_kill))
+                {
+
+                    foreach (var test in edgim_kill)
+                    {
+                        if (test.City == first_city)
+                        {
+                            return false;
+                        }
+                    }
+                }
+            }
+            if (!adjacencyList.TryGetValue(first_city.Trim(), out List<TEdge> edgim))
+            {
+                edgim = new List<TEdge>();
+                adjacencyList.Add(first_city.Trim(), edgim);
+            }
+            edgim.Add(new TEdge(second_city.Trim(), distance));
+            printList.Add(first_city.Trim() + "-" + second_city.Trim() + "," + distance);
+
+            //тут друге
+            if (!adjacencyList.TryGetValue(second_city.Trim(), out List<TEdge> edgim2))
+            {
+                edgim2 = new List<TEdge>();
+                adjacencyList.Add(second_city.Trim(), edgim2);
+            }
+            edgim2.Add(new TEdge(first_city.Trim(), distance));
+            printList.Add(second_city.Trim() + "-" + first_city.Trim() + "," + distance);
+            return true;
+        }
+
+        public bool removeelement(string first_city, string second_city)
+        {
+
+            first_city = char.ToUpper(first_city[0]) + first_city.Substring(1);
+            second_city = char.ToUpper(second_city[0]) + second_city.Substring(1);
+
+
+            if (adjacencyList.ContainsKey(first_city))
+            {
+                if (adjacencyList.TryGetValue(first_city.Trim(), out List<TEdge> edgim_kill))
+                {
+                    foreach (var test in edgim_kill)
+                    {
+                        if (test.City == second_city)
+                        {
+                            printList.Remove(first_city + "-" + second_city + "," + test.Distance);
+                            printList.Remove(second_city + "-" + first_city + "," + test.Distance);
+                            edgim_kill.Remove(test);
+
+                            return true;
+                        }
+                    }
+                }
+            }
+
+            if (adjacencyList.ContainsKey(second_city))
+            {
+                if (adjacencyList.TryGetValue(second_city.Trim(), out List<TEdge> edgim_kill))
+                {
+
+                    foreach (var test in edgim_kill)
+                    {
+                        if (test.City == first_city)
+                        {
+
+                            printList.Remove(second_city + "-" + first_city + "," + test.Distance);
+                            printList.Remove(first_city + "-" + second_city + "," + test.Distance);
+                            edgim_kill.Remove(test);
+
+                            return true;
+
+                        }
+                    }
+                }
+            }
+            return false;
+        }
+
+
+
         public override string ToString()
         {
             string str = "";
@@ -85,6 +186,8 @@ namespace Travelling
 
             return str;
         }
+
+
 
         public List<string> FindShortestPath(string from, string to)
         {
@@ -190,6 +293,5 @@ namespace Travelling
             }
             return total;
         }
-
     }
 }
