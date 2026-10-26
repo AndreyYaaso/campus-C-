@@ -81,6 +81,11 @@ namespace Travelling
         }
 
         ///location t05
+
+        public void Setname(string name)
+        {
+            this.name = name;
+        }
         public void SetLocation(string location)
         {
             if (string.IsNullOrEmpty(location))

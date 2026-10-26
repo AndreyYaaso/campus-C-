@@ -45,7 +45,6 @@
             <TextBlock Text="{Binding Info_data}" TextWrapping="Wrap" />
             <TextBlock Text="Total kilometr:"/>
             <TextBlock Text="{Binding Info_km}" TextWrapping="Wrap" />
-
         </StackPanel>
     </ScrollViewer>
 </Window>

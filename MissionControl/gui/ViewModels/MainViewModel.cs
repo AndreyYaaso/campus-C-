@@ -21,9 +21,6 @@ namespace gui.ViewModels
         private bool ismapcorrect = false;
 
         [ObservableProperty]
-        private bool isplanReady = false;
-
-        [ObservableProperty]
         private CityGraph map;
 
         [ObservableProperty]
@@ -31,6 +28,13 @@ namespace gui.ViewModels
 
         [ObservableProperty]
         private string info_km;
+
+        [ObservableProperty]
+        Traveler our_traveler = new Traveler("test");
+
+        [ObservableProperty]
+        CityGraph our_graph = new CityGraph();
+
 
     }
 }

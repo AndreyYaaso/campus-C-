@@ -1,4 +1,5 @@
-﻿namespace gui.ViewModels
+﻿using Travelling;
+namespace gui.ViewModels
 {
     public class ViewModelBase
     {

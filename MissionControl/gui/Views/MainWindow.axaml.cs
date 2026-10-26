@@ -17,9 +17,6 @@ namespace gui.Views
 
     public partial class MainWindow : Window
     {
-
-
-
         public MainWindow()
         {
             InitializeComponent();
@@ -30,7 +27,7 @@ namespace gui.Views
             distinationCity.LostFocus += checkplantoroute;
             LoadedMap.LostFocus += checkplantoroute;
         }
-        //load map
+        //ПОФИКСИЛ!
         private bool loadedhere = false;
         private async void OnLoadMapClicked(object? sender, RoutedEventArgs e)
         {
@@ -49,7 +46,7 @@ namespace gui.Views
 
             if (files is not null && DataContext is MainViewModel MainViewModel)
             {
-                MainViewModel.Map = CityGraph.LoadFromFile(files[0].TryGetLocalPath());
+                MainViewModel.Our_graph = CityGraph.LoadFromFile(files[0].TryGetLocalPath());
                 Debug.WriteLine("true");
                 loadedhere = true;
                 checkplantoroute(null, null);
@@ -68,7 +65,7 @@ namespace gui.Views
                 }
                 else if (loadedhere != true)
                 {
-                    MainViewModel.Info_data = "ox";
+                    MainViewModel.Info_data = "map isn't loaded";
                 }
                 else
                 {
@@ -80,21 +77,26 @@ namespace gui.Views
 
 
 
-        //ну вроде победа
+        // ПОФИКСИЛ!
         private async void Plan_Route_create(object? sender, RoutedEventArgs e)
         {
-            Traveler our_traveler = new Traveler(name.Text);
-            our_traveler.SetLocation(currentCity.Text);
-            CityGraph test = new CityGraph();
             if (DataContext is MainViewModel MainViewModel)
             {
-                string sub = Convert.ToString(our_traveler);
-                MainViewModel.Info_data = sub;
-
-                List<string> width_path = new List<string>(MainViewModel.Map.FindShortestPath(currentCity.Text, distinationCity.Text));
-                string sub2 = Convert.ToString(MainViewModel.Map.GetPathDistance(width_path));
+                List<string> width_path = new List<string>(MainViewModel.Our_graph.FindShortestPath(currentCity.Text, distinationCity.Text));
+                string sub2 = Convert.ToString(MainViewModel.Our_graph.GetPathDistance(width_path));
                 MainViewModel.Info_km = sub2;
+
+                MainViewModel.Our_traveler.Setname(name.Text);
+                MainViewModel.Our_traveler.SetLocation(currentCity.Text);
+
+                MainViewModel.Our_traveler.PlanRouteTo(distinationCity.Text, MainViewModel.Our_graph);
+                string sub = Convert.ToString(MainViewModel.Our_traveler);
+                MainViewModel.Info_data = sub;
             }
         }
+
+
+
+
     }
 }
