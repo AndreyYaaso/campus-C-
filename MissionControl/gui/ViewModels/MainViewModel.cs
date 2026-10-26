@@ -39,6 +39,20 @@ namespace gui.ViewModels
         [ObservableProperty]
         bool enable_toSave = false;
 
+        [ObservableProperty]
+        string loaded_name = string.Empty;
+        [ObservableProperty]
+        string loaded_current_city = string.Empty;
+
+        [ObservableProperty]
+        string loaded_destination = string.Empty;
+
+        [ObservableProperty]
+        string loaded_fullInfo = string.Empty;
+
+        [ObservableProperty]
+        string loaded_km_info = string.Empty;
+
     }
 }
 

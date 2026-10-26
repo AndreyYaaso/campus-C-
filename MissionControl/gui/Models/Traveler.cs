@@ -108,6 +108,15 @@ namespace Travelling
             return currentLocation;
         }
 
+        public List<string> getRouteList()
+        {
+            return route;
+        }
+        public string GetRouteTo()
+        {
+            return route[(route.Count) - 1];
+        }
+
         ///list rofsl t06
         public void AddCity(string city)
         {
@@ -235,6 +244,7 @@ namespace Travelling
             clone.route = new List<string>(route); //копіюємо deep
             return clone;
         }
+
 
         //t00 route engine
         public virtual string GetTravelSummary()

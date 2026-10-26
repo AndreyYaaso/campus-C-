@@ -18,15 +18,15 @@
         <StackPanel>
             <StackPanel Margin="20" Spacing="12" MaxWidth="500">
                 <TextBlock Text="Traveler Name:"/>
-                <TextBox PlaceholderText="e.g: Andrey, Yaroslav" Name="name" LostFocus="checkplantoroute" />
+                <TextBox PlaceholderText="e.g: Andrey, Yaroslav" Name="name" LostFocus="checkplantoroute" Text="{Binding Loaded_name}" />
 
                 <TextBlock Text="Current City:"/>
-                <TextBox PlaceholderText="e.g: Kharkiv, Donetsk" Name="currentCity" />
+                <TextBox PlaceholderText="e.g: Kharkiv, Donetsk" Name="currentCity" Text="{Binding Loaded_current_city}" />
 
                 <!--                     Command="{Binding PlanRouteCommand}"
                 -->
                 <TextBlock Text="Plan route:"/>
-                <TextBox PlaceholderText="e.g: Paris, Rome" Name="distinationCity"/>
+                <TextBox PlaceholderText="e.g: Paris, Rome" Name="distinationCity" Text="{Binding Loaded_destination}"/>
                 <Button Content="Load Map"
                         Click="OnLoadMapClicked"
                         HorizontalAlignment="Stretch"
@@ -46,10 +46,10 @@
                 <TextBlock Text="Result:"/>
                 <TextBlock Text="{Binding Info_data}" TextWrapping="Wrap" />
                 <TextBlock Text="Total kilometr:"/>
-                <TextBlock Text="{Binding Info_km}" TextWrapping="Wrap" />
+                <TextBlock Text="{Binding Info_km}" TextWrapping="Wrap"/>
 
                 <WrapPanel>
-                    <Button Content="Save" Click="SaveInfo" IsEnabled="{Binding Enable_toSave}" />
+                    <Button Content="Save" Click="SaveInfo" IsEnabled="{Binding Enable_toSave}"  />
                     <Button Content="Load" Click="LoadInfo" />
                 </WrapPanel>
 

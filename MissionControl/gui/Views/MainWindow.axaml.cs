@@ -11,6 +11,7 @@ using Travelling;
 using Microsoft.VisualBasic;
 using Avalonia.Markup.Xaml;
 using System;
+using Avalonia.Media.Imaging;
 
 namespace gui.Views
 {
@@ -142,7 +143,16 @@ namespace gui.Views
                 Debug.Write(file[0].TryGetLocalPath());
                 var test = Traveler.LoadFromFile(file[0].TryGetLocalPath());
                 MainViewModel.Our_traveler = test;
-                Debug.Write(MainViewModel.Our_traveler);
+                MainViewModel.Loaded_name = MainViewModel.Our_traveler.GetName();
+                MainViewModel.Loaded_current_city = MainViewModel.Our_traveler.GetLocation();
+                MainViewModel.Loaded_destination = MainViewModel.Our_traveler.GetRouteTo();
+
+
+                MainViewModel.Info_data = MainViewModel.Our_traveler.GetTravelSummary();
+
+                Debug.Write(MainViewModel.Our_traveler.getRouteList());
+
+                MainViewModel.Info_km = "no info about it";
             }
 
 
