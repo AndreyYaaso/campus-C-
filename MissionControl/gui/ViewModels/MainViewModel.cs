@@ -1,3 +1,4 @@
+using System;
 using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -35,6 +36,8 @@ namespace gui.ViewModels
         [ObservableProperty]
         CityGraph our_graph = new CityGraph();
 
+        [ObservableProperty]
+        bool enable_toSave = false;
 
     }
 }

@@ -32,7 +32,6 @@ namespace gui.Views
         private async void OnLoadMapClicked(object? sender, RoutedEventArgs e)
         {
             var topLevel = TopLevel.GetTopLevel(this);
-            if (topLevel == null) return;
 
             var files = await topLevel.StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
             {
@@ -62,6 +61,8 @@ namespace gui.Views
                     MainViewModel.Info_data = "everything is fine";
 
                     MainViewModel.Ismapcorrect = true;
+                    MainViewModel.Enable_toSave = true;
+
                 }
                 else if (loadedhere != true)
                 {
@@ -92,10 +93,60 @@ namespace gui.Views
                 MainViewModel.Our_traveler.PlanRouteTo(distinationCity.Text, MainViewModel.Our_graph);
                 string sub = Convert.ToString(MainViewModel.Our_traveler);
                 MainViewModel.Info_data = sub;
+
             }
         }
 
+        private async void SaveInfo(object? sender, RoutedEventArgs e)
+        {
+            if (DataContext is MainViewModel MainViewModel)
+            {
+                {
+                    var topLevel = TopLevel.GetTopLevel(this);
 
+                    // Start async operation to open the dialog.
+                    var file = await topLevel.StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
+                    {
+                        Title = "Save Text File",
+                        FileTypeChoices = new[]
+                        {
+                            new FilePickerFileType("Json") { Patterns = new[] { "*.json" } },
+                        },
+                        SuggestedFileName = "Traveler"
+                    });
+
+                    if (file is not null)
+                    {
+                        Uri myUri = new(Convert.ToString(file.Path));
+                        Debug.Write(myUri.AbsolutePath);
+                        MainViewModel.Our_traveler.SaveToFile(myUri.AbsolutePath);
+                    }
+                }
+            }
+        }
+        private async void LoadInfo(object? sender, RoutedEventArgs e)
+        {
+            var topLevel = TopLevel.GetTopLevel(this);
+
+            var file = await topLevel.StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
+            {
+                Title = "Load json",
+                AllowMultiple = false,
+                FileTypeFilter = new[]
+                {
+                    new FilePickerFileType("json") { Patterns = new[] { "*.json" } },
+                }
+            });
+            if (file is not null && DataContext is MainViewModel MainViewModel)
+            {
+                Debug.Write(file[0].TryGetLocalPath());
+                var test = Traveler.LoadFromFile(file[0].TryGetLocalPath());
+                MainViewModel.Our_traveler = test;
+                Debug.Write(MainViewModel.Our_traveler);
+            }
+
+
+        }
 
 
     }

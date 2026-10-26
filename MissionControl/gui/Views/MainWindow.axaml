@@ -14,37 +14,49 @@
     </Design.DataContext>
 
     <ScrollViewer>
-        <StackPanel Margin="20" Spacing="12" MaxWidth="500">
-            <TextBlock Text="Traveler Name:"/>
-            <TextBox PlaceholderText="e.g: Andrey, Yaroslav" Name="name" LostFocus="checkplantoroute" />
 
-            <TextBlock Text="Current City:"/>
-            <TextBox PlaceholderText="e.g: Kharkiv, Donetsk" Name="currentCity" />
+        <StackPanel>
+            <StackPanel Margin="20" Spacing="12" MaxWidth="500">
+                <TextBlock Text="Traveler Name:"/>
+                <TextBox PlaceholderText="e.g: Andrey, Yaroslav" Name="name" LostFocus="checkplantoroute" />
 
-            <!--                     Command="{Binding PlanRouteCommand}"
-            -->
-            <TextBlock Text="Plan route:"/>
-            <TextBox PlaceholderText="e.g: Paris, Rome" Name="distinationCity"/>
-            <Button Content="Load Map"
-                    Click="OnLoadMapClicked"
-                    HorizontalAlignment="Stretch"
-                    HorizontalContentAlignment="Center"
-                    Name="LoadedMap" />
+                <TextBlock Text="Current City:"/>
+                <TextBox PlaceholderText="e.g: Kharkiv, Donetsk" Name="currentCity" />
+
+                <!--                     Command="{Binding PlanRouteCommand}"
+                -->
+                <TextBlock Text="Plan route:"/>
+                <TextBox PlaceholderText="e.g: Paris, Rome" Name="distinationCity"/>
+                <Button Content="Load Map"
+                        Click="OnLoadMapClicked"
+                        HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center"
+                        Name="LoadedMap" />
 
 
-            <!-- button plan to route-->
-            <!--                    IsEnabled="{Binding IsMapLoaded}"
-            -->
-            <Button Content="Plan Route"
-                    IsEnabled="{Binding Ismapcorrect}"
-                    Click="Plan_Route_create"
-                    HorizontalAlignment="Stretch"
-                    HorizontalContentAlignment="Center" />
+                <!-- button plan to route-->
+                <!--                    IsEnabled="{Binding IsMapLoaded}"
+                -->
+                <Button Content="Plan Route"
+                        IsEnabled="{Binding Ismapcorrect}"
+                        Click="Plan_Route_create"
+                        HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center" />
 
-            <TextBlock Text="Result:"/>
-            <TextBlock Text="{Binding Info_data}" TextWrapping="Wrap" />
-            <TextBlock Text="Total kilometr:"/>
-            <TextBlock Text="{Binding Info_km}" TextWrapping="Wrap" />
+                <TextBlock Text="Result:"/>
+                <TextBlock Text="{Binding Info_data}" TextWrapping="Wrap" />
+                <TextBlock Text="Total kilometr:"/>
+                <TextBlock Text="{Binding Info_km}" TextWrapping="Wrap" />
+
+                <WrapPanel>
+                    <Button Content="Save" Click="SaveInfo" IsEnabled="{Binding Enable_toSave}" />
+                    <Button Content="Load" Click="LoadInfo" />
+                </WrapPanel>
+
+            </StackPanel>
+
+
         </StackPanel>
+
     </ScrollViewer>
 </Window>
