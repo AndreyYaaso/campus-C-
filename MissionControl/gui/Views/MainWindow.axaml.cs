@@ -27,6 +27,11 @@ namespace gui.Views
             currentCity.LostFocus += checkplantoroute;
             distinationCity.LostFocus += checkplantoroute;
             LoadedMap.LostFocus += checkplantoroute;
+            // addPairs.LostFocus += checkplantoroute;
+            // addpairsSecond.LostFocus += checkplantoroute;
+            // addpairsKm.LostFocus += checkplantoroute;
+            // removePairs.LostFocus += checkplantoroute;
+
         }
         //ПОФИКСИЛ!
         private bool loadedhere = false;
@@ -48,8 +53,10 @@ namespace gui.Views
             {
                 MainViewModel.Our_graph = CityGraph.LoadFromFile(files[0].TryGetLocalPath());
                 Debug.WriteLine("true");
+                MainViewModel.Loadbuttonmap = "Load map (loaded)";
                 loadedhere = true;
                 checkplantoroute(null, null);
+                MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
             }
         }
         public void checkplantoroute(object? sender, RoutedEventArgs e)
@@ -79,7 +86,7 @@ namespace gui.Views
 
 
 
-        // ПОФИКСИЛ!
+        // фиксить снова
         private async void Plan_Route_create(object? sender, RoutedEventArgs e)
         {
             if (DataContext is MainViewModel MainViewModel)
@@ -154,10 +161,30 @@ namespace gui.Views
 
                 MainViewModel.Info_km = "no info about it";
             }
-
-
+        }
+        private async void addPairsCity(object? sender, RoutedEventArgs e)
+        {
+            if (DataContext is MainViewModel MainViewModel)
+            {
+                if (int.TryParse(addpairsKm.Text, out int C))
+                {
+                    MainViewModel.Our_graph.addelement(addPairs.Text, addpairsSecond.Text, C);
+                    MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
+                }
+            }
         }
 
 
+        private async void removePairsCity(object? sender, RoutedEventArgs e)
+        {
+            if (DataContext is MainViewModel MainViewModel)
+            {
+                if (int.TryParse(addpairsKm.Text, out int C))
+                {
+                    MainViewModel.Our_graph.removeelement(removePairs.Text, removeSecond.Text);
+                    MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
+                }
+            }
+        }
     }
 }

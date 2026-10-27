@@ -10,6 +10,10 @@ namespace gui.ViewModels
     public partial class MainViewModel : ObservableObject
     {
         [ObservableProperty]
+        private string removesecond = string.Empty;
+
+        [ObservableProperty]
+
         private string name = string.Empty;
 
         [ObservableProperty]
@@ -23,6 +27,9 @@ namespace gui.ViewModels
 
         [ObservableProperty]
         private CityGraph map;
+
+        [ObservableProperty]
+        private string loadbuttonmap = "Load map (not loaded)";
 
         [ObservableProperty]
         private string info_data;
@@ -52,6 +59,21 @@ namespace gui.ViewModels
 
         [ObservableProperty]
         string loaded_km_info = string.Empty;
+
+
+        [ObservableProperty]
+        string available_cities = "no available now (load file)";
+
+        [ObservableProperty]
+        string addPairs = string.Empty;
+        [ObservableProperty]
+        string addpairsSecond = string.Empty;
+        [ObservableProperty]
+        int addpairsKm;
+
+        [ObservableProperty]
+        string removePairs = string.Empty;
+
 
     }
 }

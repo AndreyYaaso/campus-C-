@@ -78,6 +78,8 @@ namespace Travelling
             return test;
         }
 
+
+        //надо фиксить
         public bool addelement(string first_city, string second_city, int distance)
         {
             first_city = char.ToUpper(first_city[0]) + first_city.Substring(1);
@@ -129,6 +131,8 @@ namespace Travelling
             return true;
         }
 
+
+        //тоже надо фиксить
         public bool removeelement(string first_city, string second_city)
         {
 
