@@ -179,11 +179,8 @@ namespace gui.Views
         {
             if (DataContext is MainViewModel MainViewModel)
             {
-                if (int.TryParse(addpairsKm.Text, out int C))
-                {
-                    MainViewModel.Our_graph.removeelement(removePairs.Text, removeSecond.Text);
-                    MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
-                }
+                MainViewModel.Our_graph.removeelement(removePairs.Text, removeSecond.Text);
+                MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
             }
         }
     }

@@ -1,6 +1,7 @@
 ﻿using System.Collections.Generic;
 using System;
 using System.IO;
+using System.Xml.Schema;
 
 
 namespace Travelling
@@ -79,7 +80,7 @@ namespace Travelling
         }
 
 
-        //надо фиксить
+        //оказалось все работает
         public bool addelement(string first_city, string second_city, int distance)
         {
             first_city = char.ToUpper(first_city[0]) + first_city.Substring(1);
@@ -138,28 +139,37 @@ namespace Travelling
 
             first_city = char.ToUpper(first_city[0]) + first_city.Substring(1);
             second_city = char.ToUpper(second_city[0]) + second_city.Substring(1);
+            int counterofbool = 0;
 
 
             if (adjacencyList.ContainsKey(first_city))
             {
+                TEdge removetest = null;
                 if (adjacencyList.TryGetValue(first_city.Trim(), out List<TEdge> edgim_kill))
                 {
+
                     foreach (var test in edgim_kill)
                     {
                         if (test.City == second_city)
                         {
-                            printList.Remove(first_city + "-" + second_city + "," + test.Distance);
+                            removetest = test;
                             printList.Remove(second_city + "-" + first_city + "," + test.Distance);
-                            edgim_kill.Remove(test);
-
-                            return true;
+                            printList.Remove(first_city + "-" + second_city + "," + test.Distance);
+                            break;
                         }
+
                     }
+
+                    edgim_kill.Remove(removetest);
+                    counterofbool = counterofbool + 1;
+
                 }
             }
 
+            // разделить для удобства
             if (adjacencyList.ContainsKey(second_city))
             {
+                TEdge removetest = null;
                 if (adjacencyList.TryGetValue(second_city.Trim(), out List<TEdge> edgim_kill))
                 {
 
@@ -167,24 +177,34 @@ namespace Travelling
                     {
                         if (test.City == first_city)
                         {
-
-                            printList.Remove(second_city + "-" + first_city + "," + test.Distance);
+                            removetest = test;
                             printList.Remove(first_city + "-" + second_city + "," + test.Distance);
-                            edgim_kill.Remove(test);
-
-                            return true;
-
+                            printList.Remove(second_city + "-" + first_city + "," + test.Distance);
+                            break;
                         }
+
                     }
+                    edgim_kill.Remove(removetest);
+                    counterofbool = counterofbool + 1;
+
                 }
             }
-            return false;
+            if (counterofbool == 2)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
         }
 
 
 
         public override string ToString()
         {
+            Console.WriteLine(adjacencyList.Count);
+
             string str = "";
             str += string.Join("\n", printList);
 
