@@ -74,6 +74,8 @@ namespace gui.ViewModels
         [ObservableProperty]
         string removePairs = string.Empty;
 
+        [ObservableProperty]
+        private string errorHandler = string.Empty;
 
     }
 }

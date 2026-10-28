@@ -66,11 +66,11 @@
                     <Button Content="Remove" Click="removePairsCity" />
                     <TextBox PlaceholderText="e.g: Paris, Rome" Name="removePairs"/>
                     <TextBox PlaceholderText="e.g: Paris, Rome" Name="removeSecond" />
-
                 </WrapPanel>
 
-            </StackPanel>
+                <TextBlock Text="{Binding ErrorHandler}"></TextBlock>
 
+            </StackPanel>
 
         </StackPanel>
 

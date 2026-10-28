@@ -23,10 +23,12 @@ namespace gui.Views
             InitializeComponent();
             DataContext = this;
 
-            name.LostFocus += checkplantoroute;
-            currentCity.LostFocus += checkplantoroute;
-            distinationCity.LostFocus += checkplantoroute;
+            name.TextChanged += checkplantoroute;
+            currentCity.TextChanged += checkplantoroute;
+            distinationCity.TextChanged += checkplantoroute;
             LoadedMap.LostFocus += checkplantoroute;
+
+
             // addPairs.LostFocus += checkplantoroute;
             // addpairsSecond.LostFocus += checkplantoroute;
             // addpairsKm.LostFocus += checkplantoroute;
@@ -49,22 +51,47 @@ namespace gui.Views
                 }
             });
 
-            if (files is not null && DataContext is MainViewModel MainViewModel)
+            // made error here (yes)
+            if (DataContext is MainViewModel MainViewModel)
             {
-                MainViewModel.Our_graph = CityGraph.LoadFromFile(files[0].TryGetLocalPath());
-                Debug.WriteLine("true");
-                MainViewModel.Loadbuttonmap = "Load map (loaded)";
-                loadedhere = true;
-                checkplantoroute(null, null);
-                MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
+                try
+                {
+                    if (Path.GetExtension(files[0].TryGetLocalPath()) == ".txt" && files.Count > 0)
+                    {
+                        MainViewModel.Our_graph = CityGraph.LoadFromFile(files[0].TryGetLocalPath());
+                        Debug.WriteLine("true");
+                        MainViewModel.Loadbuttonmap = "Load map (loaded)";
+                        loadedhere = true;
+                        checkplantoroute(null, null);
+                        MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
+                        MainViewModel.ErrorHandler = string.Empty;
+                    }
+                    else
+                    {
+                        MainViewModel.ErrorHandler = "invalid format!";
+                    }
+                }
+                //якщо не знайшли
+                catch (IndexOutOfRangeException)
+                {
+                    MainViewModel.ErrorHandler = "file corrupted!";
+                }
+                //якщо караптед
+                catch (ArgumentOutOfRangeException)
+                {
+                    MainViewModel.ErrorHandler = "Map file not found!";
+                }
             }
         }
+
+
+        //
         public void checkplantoroute(object? sender, RoutedEventArgs e)
         {
 
             if (DataContext is MainViewModel MainViewModel)
             {
-                if (name.Text != null && currentCity.Text != null && loadedhere == true && distinationCity.Text != null)
+                if (!string.IsNullOrWhiteSpace(name.Text) && !string.IsNullOrWhiteSpace(currentCity.Text) && loadedhere == true && !string.IsNullOrWhiteSpace(distinationCity.Text))
                 {
                     MainViewModel.Info_data = "everything is fine";
 
@@ -80,27 +107,63 @@ namespace gui.Views
                 {
                     MainViewModel.Info_data = "lack of data";
                 }
-
             }
         }
 
 
 
-        // фиксить снова
+        // черновик потом переделаю
         private async void Plan_Route_create(object? sender, RoutedEventArgs e)
         {
             if (DataContext is MainViewModel MainViewModel)
             {
-                List<string> width_path = new List<string>(MainViewModel.Our_graph.FindShortestPath(currentCity.Text, distinationCity.Text));
-                string sub2 = Convert.ToString(MainViewModel.Our_graph.GetPathDistance(width_path));
-                MainViewModel.Info_km = sub2;
+                try
+                {
+                    if (!string.IsNullOrEmpty(currentCity.Text) || !string.IsNullOrEmpty(distinationCity.Text))
+                    {
+                        List<string> width_path = new List<string>(MainViewModel.Our_graph.FindShortestPath(currentCity.Text, distinationCity.Text));
+                        if (width_path != null && width_path.Count > 0)
+                        {
+                            string sub2 = Convert.ToString(MainViewModel.Our_graph.GetPathDistance(width_path));
+                            MainViewModel.Info_km = sub2;
+                            MainViewModel.ErrorHandler = "Destination not reachable";
+                        }
+                        else
+                        {
+                            MainViewModel.ErrorHandler = "Empty traveler or destination field";
+                            MainViewModel.Info_data = "error (check bellow)";
 
-                MainViewModel.Our_traveler.Setname(name.Text);
-                MainViewModel.Our_traveler.SetLocation(currentCity.Text);
+                        }
 
-                MainViewModel.Our_traveler.PlanRouteTo(distinationCity.Text, MainViewModel.Our_graph);
-                string sub = Convert.ToString(MainViewModel.Our_traveler);
-                MainViewModel.Info_data = sub;
+
+                        if (string.IsNullOrEmpty(name.Text) || string.IsNullOrWhiteSpace(name.Text))
+                        {
+                            MainViewModel.ErrorHandler = "Empty traveler or destination field";
+                            MainViewModel.Info_data = "error (check bellow)";
+                        }
+                        else
+                        {
+                            MainViewModel.Our_traveler.Setname(name.Text);
+                            MainViewModel.Our_traveler.SetLocation(currentCity.Text);
+
+                            MainViewModel.Our_traveler.PlanRouteTo(distinationCity.Text, MainViewModel.Our_graph);
+                            string sub = Convert.ToString(MainViewModel.Our_traveler);
+                            MainViewModel.Info_data = sub;
+                            MainViewModel.ErrorHandler = string.Empty;
+                        }
+
+                    }
+                    else
+                    {
+                        MainViewModel.ErrorHandler = "Empty traveler or destination field";
+                        MainViewModel.Info_data = "error (check bellow)";
+                    }
+                }
+                catch (Exception)
+                {
+                    MainViewModel.ErrorHandler = "Destination not reachable or not in map";
+                    MainViewModel.Info_data = "error (check bellow)";
+                }
 
             }
         }
@@ -111,6 +174,7 @@ namespace gui.Views
             {
                 {
                     var topLevel = TopLevel.GetTopLevel(this);
+
 
                     // Start async operation to open the dialog.
                     var file = await topLevel.StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
@@ -123,11 +187,13 @@ namespace gui.Views
                         SuggestedFileName = "Traveler"
                     });
 
+
                     if (file is not null)
                     {
                         Uri myUri = new(Convert.ToString(file.Path));
                         Debug.Write(myUri.AbsolutePath);
                         MainViewModel.Our_traveler.SaveToFile(myUri.AbsolutePath);
+
                     }
                 }
             }
@@ -145,23 +211,48 @@ namespace gui.Views
                     new FilePickerFileType("json") { Patterns = new[] { "*.json" } },
                 }
             });
-            if (file is not null && DataContext is MainViewModel MainViewModel)
+
+            if (DataContext is MainViewModel MainViewModel)
             {
-                Debug.Write(file[0].TryGetLocalPath());
-                var test = Traveler.LoadFromFile(file[0].TryGetLocalPath());
-                MainViewModel.Our_traveler = test;
-                MainViewModel.Loaded_name = MainViewModel.Our_traveler.GetName();
-                MainViewModel.Loaded_current_city = MainViewModel.Our_traveler.GetLocation();
-                MainViewModel.Loaded_destination = MainViewModel.Our_traveler.GetRouteTo();
+                try
+                {
+                    if (Path.GetExtension(file[0].TryGetLocalPath()) == ".json" && file.Count > 0)
+                    {
+                        Debug.Write(file[0].TryGetLocalPath());
+                        var test = Traveler.LoadFromFile(file[0].TryGetLocalPath());
+                        MainViewModel.Our_traveler = test;
+                        MainViewModel.Loaded_name = MainViewModel.Our_traveler.GetName();
+                        MainViewModel.Loaded_current_city = MainViewModel.Our_traveler.GetLocation();
+                        MainViewModel.Loaded_destination = MainViewModel.Our_traveler.GetRouteTo();
 
 
-                MainViewModel.Info_data = MainViewModel.Our_traveler.GetTravelSummary();
+                        MainViewModel.Info_data = MainViewModel.Our_traveler.GetTravelSummary();
 
-                Debug.Write(MainViewModel.Our_traveler.getRouteList());
+                        Debug.Write(MainViewModel.Our_traveler.getRouteList());
 
-                MainViewModel.Info_km = "no info about it";
+                        MainViewModel.Info_km = "no info about it";
+                        MainViewModel.ErrorHandler = string.Empty;
+
+                    }
+                    else
+                    {
+                        MainViewModel.ErrorHandler = "Invalid .json file during loading";
+                    }
+                }
+                catch (FileLoadException)
+                {
+                    MainViewModel.ErrorHandler = "file corrupted!";
+                }
+                //якщо караптед
+                catch (ArgumentOutOfRangeException)
+                {
+                    MainViewModel.ErrorHandler = "json not found!";
+                }
+
             }
         }
+
+        //тут еще сделать
         private async void addPairsCity(object? sender, RoutedEventArgs e)
         {
             if (DataContext is MainViewModel MainViewModel)
@@ -174,7 +265,7 @@ namespace gui.Views
             }
         }
 
-
+        //тут еще сделать 
         private async void removePairsCity(object? sender, RoutedEventArgs e)
         {
             if (DataContext is MainViewModel MainViewModel)
