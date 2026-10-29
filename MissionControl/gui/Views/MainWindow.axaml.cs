@@ -12,6 +12,7 @@ using Microsoft.VisualBasic;
 using Avalonia.Markup.Xaml;
 using System;
 using Avalonia.Media.Imaging;
+using Avalonia;
 
 namespace gui.Views
 {
@@ -29,10 +30,13 @@ namespace gui.Views
             LoadedMap.LostFocus += checkplantoroute;
 
 
-            // addPairs.LostFocus += checkplantoroute;
-            // addpairsSecond.LostFocus += checkplantoroute;
-            // addpairsKm.LostFocus += checkplantoroute;
-            // removePairs.LostFocus += checkplantoroute;
+            // addPairs.TextChanged += addPairsCity;
+            // addpairsSecond.TextChanged += addPairsCity;
+            // addpairsKm.TextChanged += addPairsCity;
+
+
+            // removePairs.TextChanged += removePairsCity;
+            // removeSecond.TextChanged += removePairsCity;
 
         }
         //ПОФИКСИЛ!
@@ -417,6 +421,42 @@ namespace gui.Views
                     MainViewModel.ErrorHandler = "invalid data";
                 }
             }
+        }
+
+        private async void Clear_Route(object? sender, RoutedEventArgs e)
+        {
+            if (DataContext is MainViewModel MainViewModel)
+            {
+
+                MainViewModel.Our_traveler = null;
+                name.Text = string.Empty;
+                currentCity.Text = string.Empty;
+                distinationCity.Text = string.Empty;
+                MainViewModel.Our_graph = null;
+                MainViewModel.Info_data = string.Empty;
+                MainViewModel.Info_km = string.Empty;
+                loadedhere = false;
+                MainViewModel.Loadbuttonmap = "Load map (not loaded)";
+
+
+                MainViewModel.Isenablechange = false;
+                MainViewModel.Ismapcorrect = false;
+
+                addPairs.Text = string.Empty;
+                addpairsSecond.Text = string.Empty;
+                addpairsKm.Text = string.Empty;
+
+                removePairs.Text = string.Empty;
+                removeSecond.Text = string.Empty;
+                MainViewModel.ErrorHandler = "data was cleared";
+
+            }
+        }
+
+
+        private async void exit(object? sender, RoutedEventArgs e)
+        {
+            Environment.Exit(0);
         }
     }
 }

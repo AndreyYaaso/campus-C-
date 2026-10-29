@@ -72,6 +72,18 @@
 
                 <TextBlock Text="{Binding ErrorHandler}"></TextBlock>
 
+
+                <Button Content="Clear route"
+                        Click="Clear_Route"
+                        HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center" />
+
+
+                <Button Content="EXIT"
+                        Click="exit"
+                        HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center" />
+
             </StackPanel>
 
         </StackPanel>
