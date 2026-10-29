@@ -317,5 +317,20 @@ namespace Travelling
             }
             return total;
         }
+
+        public bool iscontainscity(string city)
+        {
+            city = city[0].ToString().ToUpper() + city.Substring(1);
+            city = city.Trim();
+
+            if (adjacencyList.ContainsKey(city))
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
     }
 }

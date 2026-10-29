@@ -77,6 +77,9 @@ namespace gui.ViewModels
         [ObservableProperty]
         private string errorHandler = string.Empty;
 
+        [ObservableProperty]
+        bool isenablechange = false;
+
     }
 }
 

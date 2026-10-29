@@ -48,24 +48,26 @@
                 <TextBlock Text="Total kilometr:"/>
                 <TextBlock Text="{Binding Info_km}" TextWrapping="Wrap"/>
 
+
+                <!-- IsEnabled="{Binding Enable_toSave}" -->
                 <WrapPanel>
-                    <Button Content="Save" Click="SaveInfo" IsEnabled="{Binding Enable_toSave}"  />
+                    <Button Content="Save" Click="SaveInfo" IsEnabled="{Binding Enable_toSave}"/>
                     <Button Content="Load" Click="LoadInfo" />
                 </WrapPanel>
 
                 <TextBlock Text="{Binding Available_cities}"/>
 
                 <WrapPanel>
-                    <Button Content="Add" Click="addPairsCity" />
+                    <Button Content="Add" Click="addPairsCity" IsEnabled="{Binding Isenablechange}"/>
                     <TextBox PlaceholderText="e.g: Paris, Rome" Name="addPairs"/>
                     <TextBox PlaceholderText="e.g: Paris, Rome" Name="addpairsSecond" />
                     <TextBox PlaceholderText="e.g: Paris, Rome" Name="addpairsKm" />
                 </WrapPanel>
 
                 <WrapPanel>
-                    <Button Content="Remove" Click="removePairsCity" />
+                    <Button Content="Remove" Click="removePairsCity" IsEnabled="{Binding Isenablechange}" />
                     <TextBox PlaceholderText="e.g: Paris, Rome" Name="removePairs"/>
-                    <TextBox PlaceholderText="e.g: Paris, Rome" Name="removeSecond" />
+                    <TextBox PlaceholderText="e.g: Paris, Rome" Name="removeSecond"/>
                 </WrapPanel>
 
                 <TextBlock Text="{Binding ErrorHandler}"></TextBlock>
