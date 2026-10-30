@@ -41,6 +41,7 @@ namespace gui.Views
         }
         //ПОФИКСИЛ!
         private bool loadedhere = false;
+        private bool readytosave = false;
         private async void OnLoadMapClicked(object? sender, RoutedEventArgs e)
         {
             var topLevel = TopLevel.GetTopLevel(this);
@@ -64,6 +65,7 @@ namespace gui.Views
                     {
                         if (Path.GetExtension(files[0].TryGetLocalPath()) == ".txt")
                         {
+
                             MainViewModel.Our_graph = CityGraph.LoadFromFile(files[0].TryGetLocalPath());
                             Debug.WriteLine("true");
                             MainViewModel.Loadbuttonmap = "Load map (loaded)";
@@ -75,7 +77,6 @@ namespace gui.Views
                         else
                         {
                             MainViewModel.ErrorHandler = "invalid file type!";
-                            MainViewModel.Our_graph = null;
                             return;
 
                         }
@@ -83,7 +84,6 @@ namespace gui.Views
                     }
                     else
                     {
-                        MainViewModel.Our_graph = null;
                         return;
                     }
                 }
@@ -109,26 +109,25 @@ namespace gui.Views
 
                 if (!string.IsNullOrWhiteSpace(name.Text) && !string.IsNullOrWhiteSpace(currentCity.Text) && loadedhere == true && !string.IsNullOrWhiteSpace(distinationCity.Text))
                 {
-                    MainViewModel.Info_data = "everything is fine";
+                    MainViewModel.Enable_toSave = false;
+                    MainViewModel.Isenablechange = true;
 
                     MainViewModel.Ismapcorrect = true;
                 }
                 else if (loadedhere == true)
                 {
                     MainViewModel.Isenablechange = true;
+                    MainViewModel.ErrorHandler = "map loaded!";
+                    MainViewModel.Ismapcorrect = false;
                 }
-                else if (!string.IsNullOrWhiteSpace(name.Text) && !string.IsNullOrWhiteSpace(currentCity.Text) && !string.IsNullOrWhiteSpace(distinationCity.Text))
-                {
-                    MainViewModel.Enable_toSave = true;
-
-                }
-
                 else if (loadedhere != true)
                 {
                     MainViewModel.Info_data = "map isn't loaded";
                     MainViewModel.Ismapcorrect = false;
-                    MainViewModel.Enable_toSave = false;
+                    MainViewModel.Isenablechange = false; ;
+
                 }
+
 
                 else
                 {
@@ -154,6 +153,9 @@ namespace gui.Views
                         {
                             MainViewModel.ErrorHandler = "Empty traveler";
                             MainViewModel.Info_data = "error (check bellow)";
+                            MainViewModel.Info_km = "";
+                            MainViewModel.Enable_toSave = false;
+
                         }
                         else
                         {
@@ -162,6 +164,9 @@ namespace gui.Views
                             {
                                 MainViewModel.ErrorHandler = "Empty currentCity";
                                 MainViewModel.Info_data = "error (check bellow)";
+                                MainViewModel.Info_km = "";
+                                MainViewModel.Enable_toSave = false;
+
                                 return;
                             }
                             MainViewModel.Our_traveler.SetLocation(currentCity.Text);
@@ -169,11 +174,15 @@ namespace gui.Views
                             {
                                 MainViewModel.ErrorHandler = "Empty destination";
                                 MainViewModel.Info_data = "error (check bellow)";
+                                MainViewModel.Info_km = "";
+                                MainViewModel.Enable_toSave = false;
+
                                 return;
                             }
                             MainViewModel.Our_traveler.PlanRouteTo(distinationCity.Text, MainViewModel.Our_graph);
                             string sub = Convert.ToString(MainViewModel.Our_traveler);
                             MainViewModel.Info_data = sub;
+
 
                             //якщо не пусті то інша валідація
 
@@ -181,12 +190,18 @@ namespace gui.Views
                             {
                                 MainViewModel.ErrorHandler = "Currentcity not in map";
                                 MainViewModel.Info_data = "error (check bellow)";
+                                MainViewModel.Info_km = "";
+                                MainViewModel.Enable_toSave = false;
+
                                 return;
                             }
                             if (!MainViewModel.Our_graph.iscontainscity(distinationCity.Text))
                             {
                                 MainViewModel.ErrorHandler = "Destination not in map";
                                 MainViewModel.Info_data = "error (check bellow)";
+                                MainViewModel.Info_km = "";
+                                MainViewModel.Enable_toSave = false;
+
                                 return;
                             }
 
@@ -195,23 +210,30 @@ namespace gui.Views
                             Debug.Write(getwidth);
                             if (getwidth == null)
                             {
-                                MainViewModel.ErrorHandler = "cities aren't connected";
+                                MainViewModel.ErrorHandler = "no route between cities!";
                                 MainViewModel.Info_data = "error (check bellow)";
+                                MainViewModel.Info_km = "";
+                                MainViewModel.Enable_toSave = false;
+
                                 return;
                             }
+
 
                             List<string> width_path = getwidth;
                             if (width_path != null && width_path.Count > 0)
                             {
                                 string sub2 = Convert.ToString(MainViewModel.Our_graph.GetPathDistance(width_path));
                                 MainViewModel.Info_km = sub2;
-                                MainViewModel.ErrorHandler = string.Empty;
-
+                                MainViewModel.ErrorHandler = "succesful!";
+                                MainViewModel.Enable_toSave = true;
                             }
                             else
                             {
-                                MainViewModel.ErrorHandler = "cities aren't connected";
+                                MainViewModel.ErrorHandler = "no such city in list";
                                 MainViewModel.Info_data = "error (check bellow)";
+                                MainViewModel.Info_km = "";
+                                MainViewModel.Enable_toSave = false;
+
                                 return;
                             }
                         }
@@ -311,6 +333,7 @@ namespace gui.Views
                             MainViewModel.Loaded_destination = MainViewModel.Our_traveler.GetRouteTo();
 
 
+
                             MainViewModel.Info_data = MainViewModel.Our_traveler.GetTravelSummary();
 
                             Debug.Write(MainViewModel.Our_traveler.getRouteList());
@@ -369,15 +392,23 @@ namespace gui.Views
 
                 if (int.TryParse(addpairsKm.Text, out int C))
                 {
+                    if (C < 0)
+                    {
+                        MainViewModel.ErrorHandler = "invalid data";
+                        return;
+                    }
                     if (MainViewModel.Our_graph.addelement(addPairs.Text, addpairsSecond.Text, C))
                     {
                         MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
                         MainViewModel.ErrorHandler = string.Empty;
+                        MainViewModel.Enable_toSave = false;
+
 
                     }
                     else
                     {
                         MainViewModel.ErrorHandler = "invalid data";
+                        return;
                     }
                 }
                 else
@@ -415,6 +446,7 @@ namespace gui.Views
                 {
                     MainViewModel.Available_cities = MainViewModel.Our_graph.ToString();
                     MainViewModel.ErrorHandler = string.Empty;
+                    MainViewModel.Enable_toSave = false;
                 }
                 else
                 {
@@ -427,12 +459,11 @@ namespace gui.Views
         {
             if (DataContext is MainViewModel MainViewModel)
             {
-
-                MainViewModel.Our_traveler = null;
+                MainViewModel.Our_traveler = new Traveler(null);
                 name.Text = string.Empty;
                 currentCity.Text = string.Empty;
                 distinationCity.Text = string.Empty;
-                MainViewModel.Our_graph = null;
+                MainViewModel.Our_graph = new CityGraph();
                 MainViewModel.Info_data = string.Empty;
                 MainViewModel.Info_km = string.Empty;
                 loadedhere = false;
@@ -449,6 +480,8 @@ namespace gui.Views
                 removePairs.Text = string.Empty;
                 removeSecond.Text = string.Empty;
                 MainViewModel.ErrorHandler = "data was cleared";
+                MainViewModel.Enable_toSave = false;
+
 
             }
         }

@@ -160,8 +160,10 @@ namespace Travelling
 
                     }
 
-                    edgim_kill.Remove(removetest);
-                    counterofbool = counterofbool + 1;
+                    if (edgim_kill.Remove(removetest))
+                    {
+                        counterofbool = counterofbool + 1;
+                    }
 
                 }
             }
@@ -184,8 +186,10 @@ namespace Travelling
                         }
 
                     }
-                    edgim_kill.Remove(removetest);
-                    counterofbool = counterofbool + 1;
+                    if (edgim_kill.Remove(removetest))
+                    {
+                        counterofbool = counterofbool + 1;
+                    }
 
                 }
             }
@@ -215,8 +219,9 @@ namespace Travelling
 
         public List<string> FindShortestPath(string from, string to)
         {
-            from = from[0].ToString().ToUpper() + from.Substring(1);
             from = from.Trim();
+            from = from[0].ToString().ToUpper() + from.Substring(1);
+
             to = to[0].ToString().ToUpper() + to.Substring(1);
             to = to.Trim();
 
