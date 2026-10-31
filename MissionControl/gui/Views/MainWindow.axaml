@@ -15,78 +15,89 @@
 
     <ScrollViewer>
 
-        <StackPanel>
-            <StackPanel Margin="20" Spacing="12" MaxWidth="500">
-                <TextBlock Text="Traveler Name:"/>
-                <TextBox PlaceholderText="e.g: Andrey, Yaroslav" Name="name" LostFocus="checkplantoroute" Text="{Binding Loaded_name}" />
-
-                <TextBlock Text="Current City:"/>
-                <TextBox PlaceholderText="e.g: Kharkiv, Donetsk" Name="currentCity" Text="{Binding Loaded_current_city}" />
-
-                <!--                     Command="{Binding PlanRouteCommand}"
-                -->
-                <TextBlock Text="Plan route:"/>
-                <TextBox PlaceholderText="e.g: Paris, Rome" Name="distinationCity" Text="{Binding Loaded_destination}"/>
-                <Button Content="{Binding Loadbuttonmap}"
-                        Click="OnLoadMapClicked"
-                        HorizontalAlignment="Stretch"
-                        HorizontalContentAlignment="Center"
-                        Name="LoadedMap" />
+        <DockPanel >
+            <DockPanel LastChildFill="True">
+                <Border Height="25" Background="SkyBlue" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Top">
+                    <TextBlock Foreground="Black">Dock = "Top"</TextBlock>
+                </Border>
 
 
-                <!-- button plan to route-->
-                <!--                    IsEnabled="{Binding IsMapLoaded}"
-                -->
-                <Button Content="Plan Route"
-                        IsEnabled="{Binding Ismapcorrect}"
-                        Click="Plan_Route_create"
-                        HorizontalAlignment="Stretch"
-                        HorizontalContentAlignment="Center" />
-
-                <TextBlock Text="Result:"/>
-                <TextBlock Text="{Binding Info_data}" TextWrapping="Wrap" />
-                <TextBlock Text="Total kilometr:"/>
-                <TextBlock Text="{Binding Info_km}" TextWrapping="Wrap"/>
 
 
-                <!-- IsEnabled="{Binding Enable_toSave}" -->
-                <WrapPanel>
-                    <Button Content="Save" Click="SaveInfo" IsEnabled="{Binding Enable_toSave}"/>
-                    <Button Content="Load" Click="LoadInfo" />
-                </WrapPanel>
-
-                <TextBlock Text="{Binding Available_cities}"/>
-
-                <WrapPanel>
-                    <Button Content="Add" Click="addPairsCity" IsEnabled="{Binding Isenablechange}"/>
-                    <TextBox PlaceholderText="e.g: Paris, Rome" Name="addPairs"/>
-                    <TextBox PlaceholderText="e.g: Paris, Rome" Name="addpairsSecond" />
-                    <TextBox PlaceholderText="e.g: Paris, Rome" Name="addpairsKm" />
-                </WrapPanel>
-
-                <WrapPanel>
-                    <Button Content="Remove" Click="removePairsCity" IsEnabled="{Binding Isenablechange}" />
-                    <TextBox PlaceholderText="e.g: Paris, Rome" Name="removePairs"/>
-                    <TextBox PlaceholderText="e.g: Paris, Rome" Name="removeSecond"/>
-                </WrapPanel>
-
-                <TextBlock Text="{Binding ErrorHandler}"></TextBlock>
 
 
-                <Button Content="Clear route"
-                        Click="Clear_Route"
-                        HorizontalAlignment="Stretch"
-                        HorizontalContentAlignment="Center" />
+                <Border Width="200" Background="PaleGreen" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Left">
+                    <Grid
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Top"
+                        RowSpacing="10"
+                        ColumnDefinitions="100,1.5*,4*" RowDefinitions="Auto,Auto,Auto"  Margin="4">
+                        <TextBlock Grid.Row="0" Grid.Column="0 "
+                                   Text="Col0Row0:" />
+                        <TextBlock Grid.Row="1" Grid.Column="0"
+                                   Text="Col0Row1:" />
+                        <TextBlock Grid.Row="2" Grid.Column="0"
+                                   Text="Col0Row2:" />
+                        <TextBlock Grid.Row="0" Grid.Column="2"
+                                   Text="wef" />
+                        <Button Grid.Row="1" Grid.Column="1"
+                                Grid.RowSpan="2" Grid.ColumnSpan="2"
+                                HorizontalAlignment="Stretch"
+                                Content="SpansCol1-2Row1-2" />
+                    </Grid>
+                </Border>
 
 
-                <Button Content="EXIT"
-                        Click="exit"
-                        HorizontalAlignment="Stretch"
-                        HorizontalContentAlignment="Center" />
+                <Border Background="#F10202" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Right">
 
-            </StackPanel>
 
-        </StackPanel>
+                    <DockPanel VerticalAlignment="Stretch"
+                               HorizontalAlignment="Center"
+                               LastChildFill="False"
+                               Width="90"
+                               >
+                        <StackPanel DockPanel.Dock="Top" Margin="00 5 0 0 ">
+                            <Button                                    HorizontalAlignment="Center"
+                                                                       HorizontalContentAlignment="Center"
+                                                                       Width="90">
+                                <Image Source="\Assets\save.png" Height="55" HorizontalAlignment="Left" />
+                            </Button>
+                            <TextBlock >Save</TextBlock>
+
+
+                            <Button                                    HorizontalAlignment="Center"
+                                                                       HorizontalContentAlignment="Center"
+                                                                       Width="90">
+                                <Image Source="\Assets\Windows_95_FOLDER.png" Height="55" HorizontalAlignment="Left" />
+                            </Button>
+                            <TextBlock >Load</TextBlock>
+
+                        </StackPanel>
+
+
+                        <StackPanel DockPanel.Dock="Bottom">
+                            <Button                                     HorizontalAlignment="Center"
+                                                                        HorizontalContentAlignment="Center"
+                                                                        Width="90">
+                                <Image Source="\Assets\trashicon-removebg-preview.png" Height="55" HorizontalAlignment="Left" />
+                            </Button>
+                            <TextBlock >clear</TextBlock>
+
+                            <Button Margin="0 10 0 0" Content="Exit"
+                                    HorizontalAlignment="Center"
+                                    HorizontalContentAlignment="Center"
+                                    Width="90"
+                                    ></Button>
+                        </StackPanel>
+
+                    </DockPanel>
+                </Border>
+
+                <Border Background="White" BorderBrush="Black" BorderThickness="1">
+                    <TextBlock Foreground="Black">This content will "Fill" the remaining space</TextBlock>
+                </Border>
+            </DockPanel>
+        </DockPanel>
 
     </ScrollViewer>
 </Window>

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ni1pFkfouas=",
+  "dgSpecHash": "t/r2HKo7qXI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\YAA\\Desktop\\akulyk-12415\\gui\\gui.csproj",
+  "projectFilePath": "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\YAA\\.nuget\\packages\\avalonia\\12.1.1\\avalonia.12.1.1.nupkg.sha512",
     "C:\\Users\\YAA\\.nuget\\packages\\avalonia.angle.windows.natives\\2.1.27548.20260419\\avalonia.angle.windows.natives.2.1.27548.20260419.nupkg.sha512",
