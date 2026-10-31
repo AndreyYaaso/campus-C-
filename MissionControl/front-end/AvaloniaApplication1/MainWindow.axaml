@@ -1,0 +1,88 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1280" d:DesignHeight="720"
+        x:Class="AvaloniaApplication1.MainWindow"
+        Title="AvaloniaApplication1">
+
+
+
+    <DockPanel >
+        <DockPanel LastChildFill="True">
+            <Border Height="25" Background="SkyBlue" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Top">
+                <TextBlock Foreground="Black">Dock = "Top"</TextBlock>
+            </Border>
+
+
+
+
+
+
+            <Border Width="200" Background="PaleGreen" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Left">
+                <Grid
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top"
+                    RowSpacing="10"
+                    ColumnDefinitions="100,1.5*,4*" RowDefinitions="Auto,Auto,Auto"  Margin="4">
+                    <TextBlock Grid.Row="0" Grid.Column="0 "
+                               Text="Col0Row0:" />
+                    <TextBlock Grid.Row="1" Grid.Column="0"
+                               Text="Col0Row1:" />
+                    <TextBlock Grid.Row="2" Grid.Column="0"
+                               Text="Col0Row2:" />
+                    <TextBlock Grid.Row="0" Grid.Column="2"
+                               Text="wef" />
+                    <Button Grid.Row="1" Grid.Column="1"
+                            Grid.RowSpan="2" Grid.ColumnSpan="2"
+                            HorizontalAlignment="Stretch"
+                            Content="SpansCol1-2Row1-2" />
+                </Grid>
+            </Border>
+
+
+            <Border Background="#F10202" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Right">
+                <Grid
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Top"
+                    RowSpacing="350"
+                    ColumnDefinitions="40,1.5*,4*" RowDefinitions="Auto,Auto,Auto"  Margin="4">
+                    <Grid
+                        DockPanel.Dock="Top"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Top"
+                        RowSpacing="80"
+                        ColumnDefinitions="50,1.5*,4*" RowDefinitions="Auto,Auto,Auto"  >
+                        <TextBlock Grid.Row="0" Grid.Column="0 "
+                                   Text="save" />
+                        <TextBlock Grid.Row="1" Grid.Column="0 "
+                                   Text="load" />
+                    </Grid>
+
+                    <Grid
+                        DockPanel.Dock=""
+
+                        Grid.Row="1"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Top"
+                        RowSpacing="80"
+                        ColumnDefinitions="50,1.5*,4*" RowDefinitions="Auto,Auto,Auto"  >
+                        <TextBlock Grid.Row="0" Grid.Column="0 "
+                                   Text="Clear" />
+                        <TextBlock Grid.Row="1" Grid.Column="0 "
+                                   Text="exit" />
+                    </Grid>
+                </Grid>
+            </Border>
+
+            <Border Background="White" BorderBrush="Black" BorderThickness="1">
+                <TextBlock Foreground="Black">This content will "Fill" the remaining space</TextBlock>
+            </Border>
+        </DockPanel>
+    </DockPanel>
+
+
+
+
+
+</Window>
