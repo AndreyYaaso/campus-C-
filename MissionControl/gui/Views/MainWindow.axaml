@@ -20,208 +20,272 @@
 
         <DockPanel >
             <DockPanel LastChildFill="True">
-                <Border Height="25" Background="SkyBlue" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Top">
-                    <TextBlock Foreground="Black">Dock = "Top"</TextBlock>
+                <Border Height="25" Background="#C0C0C0" BorderBrush="#C0C0C0" BorderThickness="2" DockPanel.Dock="Top" Margin="2">
+                    <WrapPanel
+                        ItemSpacing="8" LineSpacing="8">
+                        <Button Content="File" />
+                        <Button Content="Map" />
+                        <Button Content="Traveler" />
+
+                    </WrapPanel>
                 </Border>
 
-                <Border Width="330" Background="PaleGreen" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Left">
-                    <DockPanel VerticalAlignment="Stretch"
-                               HorizontalAlignment="Left"
-                               LastChildFill="False"
-                               MinWidth="330"
-                               MaxWidth="700"
-                               >
+                <Border Width="330" BorderBrush="#ffffff" BorderThickness="1" DockPanel.Dock="Left">
+                    <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
+                        <DockPanel VerticalAlignment="Stretch"
+                                   HorizontalAlignment="Left"
+                                   LastChildFill="False"
+                                   MinWidth="330"
+                                   MaxWidth="700"
+                                   >
 
-                        <StackPanel DockPanel.Dock="Top" Margin="10 2 0 0 " >
-                            <TextBlock HorizontalAlignment="Left" Margin="0 5 0 0">Name</TextBlock>
-                            <TextBox HorizontalAlignment="Left" Width="310" PlaceholderText="e.g Andrey|Yarik" Margin="0 5 0 0" Name="name"></TextBox>
+                            <StackPanel DockPanel.Dock="Top" Margin="10 2 0 0 " HorizontalAlignment="Left">
+                                <TextBlock HorizontalAlignment="Left" Margin="0 5 0 0" FontSize="16">Name</TextBlock>
+                                <TextBox  Width="300" Height="30" FontSize="15" Watermark="e.g Andrey|Yarik" Margin="0 5 0 0" ></TextBox>
 
-                            <TextBlock HorizontalAlignment="Left" Margin="0 15 0 0">CurrentCity</TextBlock>
-                            <TextBox HorizontalAlignment="Left" Width="310" PlaceholderText="e.g Kyiv|Odesa" Margin="0 5 0 0" Name="currentCity"></TextBox>
+                                <TextBlock HorizontalAlignment="Left" Margin="0 15 0 0" FontSize="16">CurrentCity</TextBlock>
+                                <TextBox  Width="300" Height="30" FontSize="15" Watermark="e.g Kyiv|Odesa" Margin="0 5 0 0" ></TextBox>
 
-                            <TextBlock HorizontalAlignment="Left" Width="105" Margin="0 15 0 0">DestinationCity</TextBlock>
-                            <TextBox HorizontalAlignment="Left" Width="310" PlaceholderText="e.g Warsaw|Lviv" Margin="0 5 0 0" Name="distinationCity"></TextBox>
-
-                        </StackPanel>
-
-                        <Border BorderBrush="#F70000" BorderThickness="1" DockPanel.Dock="Top" Margin="0 15 0 10" Width="330"></Border>
-
-
-                        <ScrollViewer DockPanel.Dock="Top" MinHeight="120" MaxWidth="290" MaxHeight="360">
-                            <StackPanel  Margin="0 0 0 0 " Background="#057DE5" HorizontalAlignment="Stretch"
-                                         >
-
-                                <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                    Name:awdawd
-                                </TextBlock>
-                                <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                    CurrentCity:Lvivйцуайцуа
-
-                                </TextBlock>
-
-                                <TextBlock  Margin="0 30 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                    Destination
-                                </TextBlock>
-                                <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                    Kyiv → Lviv →
-
-
-                                </TextBlock>
-
-                                <TextBlock Margin="0 30 0 00" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                    Km: 120
-                                </TextBlock>
+                                <TextBlock HorizontalAlignment="Left" Width="105" Margin="0 15 0 0" FontSize="16">DestinationCity</TextBlock>
+                                <TextBox Width="300" Height="30" FontSize="15" Watermark="e.g Warsaw|Lviv" Margin="0 5 0 0" ></TextBox>
 
                             </StackPanel>
-                        </ScrollViewer>
+
+                            <Border BorderBrush="#808080" BorderThickness="1" DockPanel.Dock="Top"  Margin="0 15 0 0">
+                            </Border>
+                            <Border BorderBrush="#ffffff" BorderThickness="1" Background="#C0C0C0" DockPanel.Dock="Top" Margin="0 0 0 15"></Border>
+
+                            <TextBlock DockPanel.Dock="Top" Margin="5 2 5 10 " FontSize="24">Traveler Info</TextBlock>
+
+                            <ScrollViewer DockPanel.Dock="Top" MinHeight="120" MaxWidth="290" MaxHeight="360">
+
+                                <Border BorderBrush="#ffffff" BorderThickness="1">
+                                    <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
+                                        <StackPanel  Margin="0 0 0 0 " Background="#ffffff" HorizontalAlignment="Stretch"
+                                                     >
+
+                                            <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
+                                                Name:awdawd
+                                            </TextBlock>
+                                            <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
+                                                CurrentCity:Lviv
+
+                                            </TextBlock>
+
+                                            <TextBlock  Margin="0 30 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
+                                                Destination
+                                            </TextBlock>
+                                            <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
+                                                Kyiv → Lviv →
+
+
+                                            </TextBlock>
+
+                                            <TextBlock Margin="0 30 0 00" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
+                                                Km: 120
+                                            </TextBlock>
+
+                                        </StackPanel>
+                                    </Border>
+                                </Border>
+                            </ScrollViewer>
 
 
 
-                        <StackPanel DockPanel.Dock="Bottom" Margin="10 0 0 30 "  HorizontalAlignment="Center">
-                            <Button Margin="0 0 0 0" Content="Calculate Route"
-                                    Height="50"
-                                    HorizontalContentAlignment="Center"
-                                    VerticalContentAlignment="Center"
-                                    HorizontalAlignment="Stretch"
-                                    FontSize="30"
-                                    ></Button>
 
-                        </StackPanel>
-                    </DockPanel>
+                            <StackPanel DockPanel.Dock="Bottom" Margin="10 0 0 30 "  HorizontalAlignment="Center">
+                                <Button Margin="0 0 0 0"
+                                        Height="50"
+                                        HorizontalContentAlignment="Center"
+                                        VerticalContentAlignment="Center"
+                                        HorizontalAlignment="Stretch"
+                                        FontSize="30"
+                                        FontWeight="UltraLight"
+                                        >
+
+                                    <StackPanel
+                                        Orientation="Horizontal">
+                                        <TextBlock>Get Route</TextBlock>
+                                        <Image Source="\Assets\calculator.png" Height="40" Margin="10 0 0 0" />
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </DockPanel>
+                    </Border>
                 </Border>
 
 
 
 
                 <!-- сделано вроде -->
-                <Border Background="#F10202" BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Right">
+                <Border BorderBrush="#ffffff" BorderThickness="1" DockPanel.Dock="Right">
+                    <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
+                        <DockPanel VerticalAlignment="Stretch"
+                                   HorizontalAlignment="Center"
+                                   LastChildFill="False"
+                                   Width="90"
+
+                                   >
+                            <StackPanel DockPanel.Dock="Top" Margin="0 5 0 0 " >
+                                <Button                                    HorizontalAlignment="Center"
+                                                                           HorizontalContentAlignment="Center"
+                                                                           Width="90">
+                                    <StackPanel>
+                                        <Image Source="\Assets\save.png" Height="55" HorizontalAlignment="Left" />
+                                        <TextBlock >Save</TextBlock>
+                                    </StackPanel>
+
+                                </Button>
 
 
-                    <DockPanel VerticalAlignment="Stretch"
-                               HorizontalAlignment="Center"
-                               LastChildFill="False"
-                               Width="90"
-
-                               >
-                        <StackPanel DockPanel.Dock="Top" Margin="00 5 0 0 " >
-                            <Button                                    HorizontalAlignment="Center"
-                                                                       HorizontalContentAlignment="Center"
-                                                                       Width="90">
-                                <Image Source="\Assets\save.png" Height="55" HorizontalAlignment="Left" />
-                            </Button>
-                            <TextBlock >Save</TextBlock>
+                                <Button                                    HorizontalAlignment="Center"
+                                                                           HorizontalContentAlignment="Center"
+                                                                           Width="90" Margin="0 10 0 0 ">
+                                    <StackPanel>
+                                        <Image Source="\Assets\Windows_95_FOLDER.png" Height="55" HorizontalAlignment="Left" />
+                                        <TextBlock HorizontalAlignment="Center" FontSize="12">Load</TextBlock>
+                                    </StackPanel>
+                                </Button>
 
 
-                            <Button                                    HorizontalAlignment="Center"
-                                                                       HorizontalContentAlignment="Center"
-                                                                       Width="90">
-                                <Image Source="\Assets\Windows_95_FOLDER.png" Height="55" HorizontalAlignment="Left" />
-                            </Button>
-                            <TextBlock >Load</TextBlock>
-
-                        </StackPanel>
+                            </StackPanel>
 
 
+                            <StackPanel DockPanel.Dock="Bottom">
+                                <StackPanel>
+                                    <Button                                     HorizontalAlignment="Center"
+                                                                                HorizontalContentAlignment="Center"
+                                                                                Width="90">
+                                        <StackPanel>
+                                            <Image Source="\Assets\trashicon-removebg-preview.png" Height="55" HorizontalAlignment="Left" />
+                                            <TextBlock HorizontalAlignment="Center" FontSize="12">clear</TextBlock>
+                                        </StackPanel>
+                                    </Button>
 
-                        <StackPanel DockPanel.Dock="Bottom">
-                            <Button                                     HorizontalAlignment="Center"
-                                                                        HorizontalContentAlignment="Center"
-                                                                        Width="90">
-                                <Image Source="\Assets\trashicon-removebg-preview.png" Height="55" HorizontalAlignment="Left" />
-                            </Button>
-                            <TextBlock >clear</TextBlock>
-
-                            <Border BorderBrush="Black" BorderThickness="1" DockPanel.Dock="Top" Margin="0 10 0 0" Width="640"></Border>
+                                </StackPanel>
 
 
 
-                            <Button Margin="0 0 0 0" Content="Exit"
-                                    HorizontalContentAlignment="Center"
-                                    VerticalContentAlignment="Center"
-                                    HorizontalAlignment="Stretch"
 
-                                    ></Button>
-                        </StackPanel>
+                                <Button Margin="0 10 0 0" Content="Exit"
+                                        HorizontalContentAlignment="Center"
+                                        VerticalContentAlignment="Center"
+                                        HorizontalAlignment="Stretch"
 
-                    </DockPanel>
+                                        ></Button>
+                            </StackPanel>
+
+
+                        </DockPanel>
+                    </Border>
+
+
                 </Border>
 
-                <Border Background="#AAFF00" BorderBrush="Black" BorderThickness="1">
-                    <DockPanel VerticalAlignment="Stretch"
-                               HorizontalAlignment="Stretch"
-                               LastChildFill="false"
-                               >
-                        <StackPanel DockPanel.Dock="Top" >
-                            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto"
-                                  >
-                                <ScrollViewer  Width="550" Height="400" Margin="0 25 0 0" Grid.Column="0" Grid.Row="0" HorizontalAlignment="Center" Grid.ColumnSpan="2"  >
-                                    <StackPanel  Margin="0 0 0 0 " Background="#FF00F7"
-                                                 >
+                <Border BorderBrush="#ffffff" BorderThickness="1">
+                    <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
+                        <DockPanel VerticalAlignment="Stretch"
+                                   HorizontalAlignment="Stretch"
+                                   LastChildFill="false"
+                                   >
+                            <StackPanel DockPanel.Dock="Top" >
+                                <StackPanel Margin="0 5 0 0" Grid.Row="1" Grid.Column="0" Orientation="Horizontal" HorizontalAlignment="Center">
+                                    <TextBlock FontSize="45" HorizontalAlignment="Center">Map info</TextBlock>
+                                    <Image Source="\Assets\mapcard.png" Height="55" Width="70"></Image>
 
-                                        <TextBlock  Margin="0 00 0 0" FontSize="55" TextWrapping="Wrap" TextAlignment="Left">
-                                            Kyiv-Lviv,540
-                                            Lviv-Warsaw,390
-                                            Kyiv-Odesa,480
-                                            Kyiv-Odesa,480
-                                            Kyiv-Odesa,480
-                                            Kyiv-Odesa,480
-                                            Kyiv-Odesa,480
-                                            Kyiv-Odesa,480
+                                </StackPanel>
+                                <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto"
+                                      >
 
-                                        </TextBlock>
+                                    <ScrollViewer  Width="550" Height="350" Margin="0 10 0 0" Grid.Column="0" Grid.Row="0" HorizontalAlignment="Center" Grid.ColumnSpan="2"  >
+                                        <Border BorderBrush="#ffffff" BorderThickness="1">
+                                            <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
+                                                <StackPanel  Margin="0 0 0 0 " Background="#ffffff"
+                                                             >
+
+                                                    <TextBlock  Margin="0 0 0 0" FontSize="70" TextWrapping="Wrap" TextAlignment="Left">
+                                                        Kyiv-Lviv,540
+                                                        Lviv-Warsaw,390
+                                                        Kyiv-Odesa,480
+
+
+                                                    </TextBlock>
+                                                </StackPanel>
+                                            </Border>
+                                        </Border>
+                                    </ScrollViewer>
+
+                                    <StackPanel Margin="0 -8 -100 0" Grid.Row="1" Grid.Column="0">
+                                        <TextBlock  Margin="0 30 0 0" Width="300">First city</TextBlock>
+                                        <TextBox Width="300" Height="30" FontSize="15"></TextBox>
+                                        <TextBlock Margin="0 15 0 0" Width="300">Second city</TextBlock>
+                                        <TextBox Width="300" Height="30" FontSize="15"></TextBox>
+                                        <TextBlock  Margin="0 15 0 0" Width="300">distant</TextBlock>
+                                        <TextBox Width="300" Height="30" FontSize="15"></TextBox>
                                     </StackPanel>
-                                </ScrollViewer>
 
-                                <StackPanel Margin="0 10 0 0" Grid.Row="1" Grid.Column="0">
-                                    <TextBlock  Margin="0 15 0 0" Width="300">CurrentCity</TextBlock>
-                                    <TextBox Width="300">sefsefsef</TextBox>
-                                    <TextBlock Margin="0 15 0 0" Width="300">CurrentCity</TextBlock>
-                                    <TextBox Width="300">sefsefsef</TextBox>
-                                    <TextBlock  Margin="0 15 0 0" Width="300">CurrentCity</TextBlock>
-                                    <TextBox Width="300">sefsefsef</TextBox>
-                                </StackPanel>
+                                    <StackPanel Margin="0 5 30 0" Grid.Row="1" Grid.Column="1">
+                                        <Button
+                                            Margin="0 15 0 0"
 
-                                <StackPanel Margin="00 20 0 0" Grid.Row="1" Grid.Column="1">
-                                    <Button
-                                        Margin="0 15 0 0"
+                                            Width="150"
+                                            Height="50"
+                                            HorizontalContentAlignment="Center"
+                                            VerticalContentAlignment="Center"
+                                            HorizontalAlignment="Stretch"
 
-                                        Width="150"
-                                        Height="50"
-                                        HorizontalContentAlignment="Center"
-                                        VerticalContentAlignment="Center"
-                                        HorizontalAlignment="Stretch"
+                                            ><StackPanel
+                                                Orientation="Horizontal">
+                                                <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" >Load Map</TextBlock>
+                                                <Image Source="\Assets\globus.png" Height="40" Margin="10 0 0 0" />
+                                            </StackPanel></Button>
+                                        <Button
+                                            Margin="0 15 0 0"
+                                            Width="150"
+                                            Height="50"
+                                            HorizontalContentAlignment="Center"
+                                            VerticalContentAlignment="Center"
+                                            HorizontalAlignment="Stretch"
 
-                                        >LOAD MAP</Button>
-                                    <Button
-                                        Margin="0 15 0 0"
-                                        Width="150"
-                                        Height="50"
-                                        HorizontalContentAlignment="Center"
-                                        VerticalContentAlignment="Center"
-                                        HorizontalAlignment="Stretch"
+                                            >                                    <StackPanel
+                                                Orientation="Horizontal">
+                                                <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" >ADD</TextBlock>
+                                                <Image Source="\Assets\canvas.png" Height="50" Margin="10 0 0 0" />
+                                            </StackPanel>
+                                        </Button>
+                                        <Button
+                                            Margin="0 15 0 0"
 
-                                        >ADD</Button>
-                                    <Button
-                                        Margin="0 15 0 0"
-
-                                        Width="150"
-                                        Height="50"
-                                        HorizontalContentAlignment="Center"
-                                        VerticalContentAlignment="Center"
-                                        HorizontalAlignment="Stretch"
-                                        >REMOVE</Button>
-                                </StackPanel>
-
-
-                            </Grid>
-                        </StackPanel>
+                                            Width="150"
+                                            Height="50"
+                                            HorizontalContentAlignment="Center"
+                                            VerticalContentAlignment="Center"
+                                            HorizontalAlignment="Stretch"
+                                            ><StackPanel
+                                                Orientation="Horizontal">
+                                                <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" >Remove</TextBlock>
+                                                <Image Source="\Assets\canvas2.png" Height="40" Margin="10 0 0 0" />
+                                            </StackPanel></Button>
+                                    </StackPanel>
 
 
-                        <StackPanel DockPanel.Dock="Bottom" HorizontalAlignment="Stretch" Background="#0B69BC">
-                            <TextBlock  FontSize="26"  HorizontalAlignment="Center" VerticalAlignment="Stretch" Background="#2B9191">invalid file type!</TextBlock>
-                        </StackPanel>
+                                </Grid>
+                            </StackPanel>
 
-                    </DockPanel>
+
+                            <StackPanel DockPanel.Dock="Bottom" HorizontalAlignment="Stretch" >
+                                <Border BorderBrush="#808080" BorderThickness="1"  Margin="1">
+                                    <Border BorderBrush="#C0C0C0" BorderThickness="1" Background="#ffff">
+                                        <TextBlock  FontSize="26"  HorizontalAlignment="Center" VerticalAlignment="Stretch">invalid file type!</TextBlock>
+
+                                    </Border>
+                                </Border>
+
+                            </StackPanel>
+
+                        </DockPanel>
+                    </Border>
+
                 </Border>
 
 
