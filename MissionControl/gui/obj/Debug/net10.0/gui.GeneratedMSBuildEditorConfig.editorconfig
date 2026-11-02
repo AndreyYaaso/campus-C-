@@ -6,13 +6,29 @@ build_property.AvaloniaNameGeneratorFilterByPath = *
 build_property.AvaloniaNameGeneratorFilterByNamespace = *
 build_property.AvaloniaNameGeneratorViewFileNamingStrategy = NamespaceAndClassName
 build_property.AvaloniaNameGeneratorAttachDevTools = true
+build_property.TargetFramework = net10.0
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.RuntimeIdentifier = 
+build_property.AppHostRuntimeIdentifier = win-x64
+build_property.DefaultAppHostRuntimeIdentifier = win-x64
+build_property.NETCoreSdkPortableRuntimeIdentifier = win-x64
+build_property.IsTestProject = 
+build_property.AvaloniaMainPackageVersion = 11.3.0
+build_property.HasAvaloniaDiagnosticsSupport = true
+build_property.AvaloniaUseCompiledBindingsByDefault = false
+build_property._AvnB64ProjectAssetsFile = YzpcVXNlcnNcWUFBXERlc2t0b3BcY2FtcHVzXE1pc3Npb25Db250cm9sXGd1aVxvYmpccHJvamVjdC5hc3NldHMuanNvbg==
+build_property._AvnB64ProjectDepsFilePath = 
+build_property._AvnB64ProjectRuntimeConfigFilePath = 
+build_property._AvnB64IntermediateOutputPath = b2JqXERlYnVnXG5ldDEwLjBc
+build_property._AvnB64PublishDir = YmluXERlYnVnXG5ldDEwLjBccHVibGlzaFw=
+build_property._AvnB64AvaloniaPreviewerNetCoreToolPath = QzpcVXNlcnNcWUFBXC5udWdldFxwYWNrYWdlc1xhdmFsb25pYVwxMS4zLjBcYnVpbGRUcmFuc2l0aXZlXFwuLlx0b29sc1xuZXRzdGFuZGFyZDIuMFxkZXNpZ25lclxBdmFsb25pYS5EZXNpZ25lci5Ib3N0QXBwLmRsbA==
 build_property.MvvmToolkitEnableINotifyPropertyChangingSupport = true
 build_property._MvvmToolkitIsUsingWindowsRuntimePack = false
 build_property.CsWinRTComponent = 
 build_property.CsWinRTAotOptimizerEnabled = 
 build_property.CsWinRTAotWarningLevel = 
-build_property.TargetFramework = net10.0
-build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0
 build_property.TargetPlatformMinVersion = 
 build_property.UsingMicrosoftNETSdkWeb = 

@@ -40,14 +40,14 @@
                                    >
 
                             <StackPanel DockPanel.Dock="Top" Margin="10 2 0 0 " HorizontalAlignment="Left">
-                                <TextBlock HorizontalAlignment="Left" Margin="0 5 0 0" FontSize="16">Name</TextBlock>
-                                <TextBox  Width="300" Height="30" FontSize="15" Watermark="e.g Andrey|Yarik" Margin="0 5 0 0" ></TextBox>
+                                <TextBlock HorizontalAlignment="Left" Margin="0 5 0 0" FontSize="16" >Name</TextBlock>
+                                <TextBox  Width="300" Height="30" FontSize="15" Watermark="e.g Andrey|Yarik" Margin="0 5 0 0" Name="name" Text="{Binding Loaded_name}"></TextBox>
 
                                 <TextBlock HorizontalAlignment="Left" Margin="0 15 0 0" FontSize="16">CurrentCity</TextBlock>
-                                <TextBox  Width="300" Height="30" FontSize="15" Watermark="e.g Kyiv|Odesa" Margin="0 5 0 0" ></TextBox>
+                                <TextBox  Width="300" Height="30" FontSize="15" Watermark="e.g Kyiv|Odesa" Margin="0 5 0 0" Name="currentCity" Text="{Binding Loaded_current_city}" ></TextBox>
 
                                 <TextBlock HorizontalAlignment="Left" Width="105" Margin="0 15 0 0" FontSize="16">DestinationCity</TextBlock>
-                                <TextBox Width="300" Height="30" FontSize="15" Watermark="e.g Warsaw|Lviv" Margin="0 5 0 0" ></TextBox>
+                                <TextBox Width="300" Height="30" FontSize="15" Watermark="e.g Warsaw|Lviv" Margin="0 5 0 0" Name="distinationCity" Text="{Binding Loaded_destination}" ></TextBox>
 
                             </StackPanel>
 
@@ -64,25 +64,22 @@
                                         <StackPanel  Margin="0 0 0 0 " Background="#ffffff" HorizontalAlignment="Stretch"
                                                      >
 
-                                            <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                                Name:awdawd
+                                            <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Info_data}">
                                             </TextBlock>
                                             <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                                CurrentCity:Lviv
+
 
                                             </TextBlock>
 
                                             <TextBlock  Margin="0 30 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                                Destination
+                                                ЗАТЫЧКИ
                                             </TextBlock>
                                             <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                                Kyiv → Lviv →
-
-
+                                                ЗАТЫЧКИ
                                             </TextBlock>
 
-                                            <TextBlock Margin="0 30 0 00" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
-                                                Km: 120
+                                            <TextBlock Margin="0 30 0 00" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Info_km}">
+
                                             </TextBlock>
 
                                         </StackPanel>
@@ -101,6 +98,8 @@
                                         HorizontalAlignment="Stretch"
                                         FontSize="30"
                                         FontWeight="UltraLight"
+                                        IsEnabled="{Binding Ismapcorrect}"
+                                        Click="Plan_Route_create"
                                         >
 
                                     <StackPanel
@@ -129,7 +128,10 @@
                             <StackPanel DockPanel.Dock="Top" Margin="0 5 0 0 " >
                                 <Button                                    HorizontalAlignment="Center"
                                                                            HorizontalContentAlignment="Center"
-                                                                           Width="90">
+                                                                           Width="90"
+                                                                           Click="SaveInfo" IsEnabled="{Binding Enable_toSave}"
+                                                                           >
+
                                     <StackPanel>
                                         <Image Source="\Assets\save.png" Height="55" HorizontalAlignment="Left" />
                                         <TextBlock >Save</TextBlock>
@@ -140,7 +142,8 @@
 
                                 <Button                                    HorizontalAlignment="Center"
                                                                            HorizontalContentAlignment="Center"
-                                                                           Width="90" Margin="0 10 0 0 ">
+                                                                           Width="90" Margin="0 10 0 0"
+                                                                           Click="LoadInfo">
                                     <StackPanel>
                                         <Image Source="\Assets\Windows_95_FOLDER.png" Height="55" HorizontalAlignment="Left" />
                                         <TextBlock HorizontalAlignment="Center" FontSize="12">Load</TextBlock>
@@ -155,10 +158,11 @@
                                 <StackPanel>
                                     <Button                                     HorizontalAlignment="Center"
                                                                                 HorizontalContentAlignment="Center"
-                                                                                Width="90">
+                                                                                Width="90"
+                                                                                Click="Clear_Route">
                                         <StackPanel>
                                             <Image Source="\Assets\trashicon-removebg-preview.png" Height="55" HorizontalAlignment="Left" />
-                                            <TextBlock HorizontalAlignment="Center" FontSize="12">clear</TextBlock>
+                                            <TextBlock HorizontalAlignment="Center" FontSize="12">Clear</TextBlock>
                                         </StackPanel>
                                     </Button>
 
@@ -171,6 +175,7 @@
                                         HorizontalContentAlignment="Center"
                                         VerticalContentAlignment="Center"
                                         HorizontalAlignment="Stretch"
+                                        Click="exit"
 
                                         ></Button>
                             </StackPanel>
@@ -197,16 +202,14 @@
                                 <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto"
                                       >
 
-                                    <ScrollViewer  Width="550" Height="350" Margin="0 10 0 0" Grid.Column="0" Grid.Row="0" HorizontalAlignment="Center" Grid.ColumnSpan="2"  >
+                                    <ScrollViewer  Width="550" Height="290" Margin="0 10 0 0" Grid.Column="0" Grid.Row="0" HorizontalAlignment="Center" Grid.ColumnSpan="2"  >
                                         <Border BorderBrush="#ffffff" BorderThickness="1">
                                             <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
                                                 <StackPanel  Margin="0 0 0 0 " Background="#ffffff"
                                                              >
 
-                                                    <TextBlock  Margin="0 0 0 0" FontSize="70" TextWrapping="Wrap" TextAlignment="Left">
-                                                        Kyiv-Lviv,540
-                                                        Lviv-Warsaw,390
-                                                        Kyiv-Odesa,480
+                                                    <TextBlock  Margin="0 0 0 0" FontSize="40" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Available_cities}">
+
 
 
                                                     </TextBlock>
@@ -217,11 +220,11 @@
 
                                     <StackPanel Margin="0 -8 -100 0" Grid.Row="1" Grid.Column="0">
                                         <TextBlock  Margin="0 30 0 0" Width="300">First city</TextBlock>
-                                        <TextBox Width="300" Height="30" FontSize="15"></TextBox>
+                                        <TextBox Width="300" Height="30" FontSize="15" Name="addPairs"></TextBox>
                                         <TextBlock Margin="0 15 0 0" Width="300">Second city</TextBlock>
-                                        <TextBox Width="300" Height="30" FontSize="15"></TextBox>
+                                        <TextBox Width="300" Height="30" FontSize="15" Name="addpairsSecond"></TextBox>
                                         <TextBlock  Margin="0 15 0 0" Width="300">distant</TextBlock>
-                                        <TextBox Width="300" Height="30" FontSize="15"></TextBox>
+                                        <TextBox Width="300" Height="30" FontSize="15" Name="addpairsKm"></TextBox>
                                     </StackPanel>
 
                                     <StackPanel Margin="0 5 30 0" Grid.Row="1" Grid.Column="1">
@@ -233,10 +236,12 @@
                                             HorizontalContentAlignment="Center"
                                             VerticalContentAlignment="Center"
                                             HorizontalAlignment="Stretch"
+                                            Click="OnLoadMapClicked"
+                                            Name="LoadedMap"
 
                                             ><StackPanel
                                                 Orientation="Horizontal">
-                                                <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" >Load Map</TextBlock>
+                                                <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" Text="{Binding Loadbuttonmap}" ></TextBlock>
                                                 <Image Source="\Assets\globus.png" Height="40" Margin="10 0 0 0" />
                                             </StackPanel></Button>
                                         <Button
@@ -246,6 +251,8 @@
                                             HorizontalContentAlignment="Center"
                                             VerticalContentAlignment="Center"
                                             HorizontalAlignment="Stretch"
+                                            Click="addPairsCity"
+                                            IsEnabled="{Binding Isenablechange}"
 
                                             >                                    <StackPanel
                                                 Orientation="Horizontal">
@@ -261,6 +268,7 @@
                                             HorizontalContentAlignment="Center"
                                             VerticalContentAlignment="Center"
                                             HorizontalAlignment="Stretch"
+                                            Click="removePairsCity" IsEnabled="{Binding Isenablechange}"
                                             ><StackPanel
                                                 Orientation="Horizontal">
                                                 <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" >Remove</TextBlock>
@@ -276,7 +284,7 @@
                             <StackPanel DockPanel.Dock="Bottom" HorizontalAlignment="Stretch" >
                                 <Border BorderBrush="#808080" BorderThickness="1"  Margin="1">
                                     <Border BorderBrush="#C0C0C0" BorderThickness="1" Background="#ffff">
-                                        <TextBlock  FontSize="26"  HorizontalAlignment="Center" VerticalAlignment="Stretch">invalid file type!</TextBlock>
+                                        <TextBlock  FontSize="26"  HorizontalAlignment="Center" VerticalAlignment="Stretch" Text="{Binding ErrorHandler}"></TextBlock>
 
                                     </Border>
                                 </Border>

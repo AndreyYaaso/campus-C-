@@ -80,6 +80,9 @@ namespace gui.ViewModels
         [ObservableProperty]
         bool isenablechange = false;
 
+        [ObservableProperty]
+        private string ourName = string.Empty;
+
     }
 }
 
