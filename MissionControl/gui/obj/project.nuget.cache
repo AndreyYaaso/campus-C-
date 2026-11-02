@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lENnjBQP8Yk=",
+  "dgSpecHash": "tE4zd+SP1DM=",
   "success": true,
-  "projectFilePath": "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
+  "projectFilePath": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\YAA\\.nuget\\packages\\avalonia\\11.3.0\\avalonia.11.3.0.nupkg.sha512",
     "C:\\Users\\YAA\\.nuget\\packages\\avalonia.angle.windows.natives\\2.1.22045.20230930\\avalonia.angle.windows.natives.2.1.22045.20230930.nupkg.sha512",
@@ -41,9 +41,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Tmds.DBus.Protocol' 0.21.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-xrw6-gwf8-vvr9",
-      "projectPath": "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
+      "projectPath": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
       "warningLevel": 1,
-      "filePath": "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
+      "filePath": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
       "libraryId": "Tmds.DBus.Protocol",
       "targetGraphs": [
         "net10.0"

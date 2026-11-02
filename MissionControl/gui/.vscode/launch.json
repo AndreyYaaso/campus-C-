@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Avalonia: gui",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/gui.csproj"
+        }
+    ]
+}

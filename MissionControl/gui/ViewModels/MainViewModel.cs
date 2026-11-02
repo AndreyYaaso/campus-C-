@@ -81,7 +81,10 @@ namespace gui.ViewModels
         bool isenablechange = false;
 
         [ObservableProperty]
-        private string ourName = string.Empty;
+        private string ourDistant = string.Empty;
+
+        [ObservableProperty]
+        private string ourcurrentCity = string.Empty;
 
     }
 }

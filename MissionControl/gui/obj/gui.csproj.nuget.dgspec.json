@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj": {}
+    "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj": {}
   },
   "projects": {
-    "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj": {
+    "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
+        "projectUniqueName": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
         "projectName": "gui",
-        "projectPath": "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
+        "projectPath": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\gui.csproj",
         "packagesPath": "C:\\Users\\YAA\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\obj\\",
+        "outputPath": "C:\\Users\\YAA\\Desktop\\campus\\MissionControl\\gui\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
