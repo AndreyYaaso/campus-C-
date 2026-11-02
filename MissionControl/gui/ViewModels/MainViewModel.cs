@@ -86,6 +86,16 @@ namespace gui.ViewModels
         [ObservableProperty]
         private string ourcurrentCity = string.Empty;
 
+        [ObservableProperty]
+        private string externalColor = "#ffffff";
+        [ObservableProperty]
+        private string insideColor = "#808080";
+        [ObservableProperty]
+        private string borderColor = "#C0C0C0";
+
+        [ObservableProperty]
+        private string fontColor = "#000000";
+
     }
 }
 

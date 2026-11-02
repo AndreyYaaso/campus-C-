@@ -41,7 +41,57 @@ namespace gui.Views
             // removeSecond.TextChanged += removePairsCity;
 
         }
+
+        // private async void SetTheme(object? sender, RoutedEventArgs e)
+        // {
+
+        // }
+
         //ПОФИКСИЛ!
+        private async void SetWhite(object? sender, RoutedEventArgs e)
+        {
+            if (DataContext is MainViewModel MainViewModel)
+            {
+                MainViewModel.ExternalColor = "#ffffff";
+                MainViewModel.InsideColor = "#808080";
+                MainViewModel.BorderColor = "#C0C0C0";
+                MainViewModel.FontColor = "#000000";
+
+            }
+        }
+        private async void SetDark(object? sender, RoutedEventArgs e)
+        {
+            if (DataContext is MainViewModel MainViewModel)
+            {
+                MainViewModel.ExternalColor = "#808080";
+                MainViewModel.InsideColor = "#1A1A1A";
+                MainViewModel.BorderColor = "#333333";
+                MainViewModel.FontColor = "#ffffff";
+            }
+        }
+        private async void SetRed(object? sender, RoutedEventArgs e)
+        {
+            if (DataContext is MainViewModel MainViewModel)
+            {
+                MainViewModel.ExternalColor = "#E26E6E";
+                MainViewModel.InsideColor = "#B53131";
+                MainViewModel.BorderColor = "#6E1B1B";
+                MainViewModel.FontColor = "#ffffff";
+
+            }
+        }
+        private async void SetBlue(object? sender, RoutedEventArgs e)
+        {
+            if (DataContext is MainViewModel MainViewModel)
+            {
+                MainViewModel.ExternalColor = "#4B54DC";
+                MainViewModel.InsideColor = "#2A2CB0";
+                MainViewModel.BorderColor = "#24268d";
+                MainViewModel.FontColor = "#ffffff";
+            }
+        }
+
+
         private bool loadedhere = false;
         private bool readytosave = false;
 
@@ -185,7 +235,8 @@ namespace gui.Views
                             }
                             MainViewModel.Our_traveler.PlanRouteTo(distinationCity.Text, MainViewModel.Our_graph);
                             string sub = Convert.ToString(MainViewModel.Our_traveler.GetName());
-                            sub = "name: " + sub;
+                            sub = "Name: " + char.ToUpper(sub[0]) + sub.Substring(1);
+                            ;
                             MainViewModel.Info_data = sub;
 
                             string sub3 = Convert.ToString(MainViewModel.Our_traveler.GetLocation());
@@ -496,7 +547,7 @@ namespace gui.Views
 
                 MainViewModel.OurcurrentCity = string.Empty;
                 MainViewModel.OurDistant = string.Empty;
-
+                MainViewModel.Available_cities = "no available now(load file)";
 
                 MainViewModel.Isenablechange = false;
                 MainViewModel.Ismapcorrect = false;
@@ -514,10 +565,20 @@ namespace gui.Views
             }
         }
 
+        protected override void OnClosed(EventArgs e)
+        {
+
+            name.TextChanged -= checkplantoroute;
+            currentCity.TextChanged -= checkplantoroute;
+            distinationCity.TextChanged -= checkplantoroute;
+            LoadedMap.LostFocus -= checkplantoroute;
+            base.OnClosed(e);
+        }
+
 
         private async void exit(object? sender, RoutedEventArgs e)
         {
-            Environment.Exit(0);
+            Close();
         }
     }
 }

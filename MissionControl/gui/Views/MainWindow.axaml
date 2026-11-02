@@ -20,18 +20,72 @@
 
         <DockPanel >
             <DockPanel LastChildFill="True">
-                <Border Height="25" Background="#C0C0C0" BorderBrush="#C0C0C0" BorderThickness="2" DockPanel.Dock="Top" Margin="2">
-                    <WrapPanel
-                        ItemSpacing="8" LineSpacing="8">
-                        <Button Content="File" />
-                        <Button Content="Map" />
-                        <Button Content="Traveler" />
+                <Border Height="25" Background="{Binding BorderColor}" BorderBrush="{Binding BorderColor}" BorderThickness="2" DockPanel.Dock="Top" Margin="2">
+                    <DockPanel DockPanel.Dock="Left">
+                        <Button Content="File" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}">
+                            <Button.Flyout >
+                                <Flyout>
+                                    <StackPanel>
+                                        <Button Content="Save" Click="SaveInfo" IsEnabled="{Binding Enable_toSave}" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}" />
+                                        <Button Content="Load"
+                                                Click="LoadInfo"
+                                                Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
+                                                > </Button>
+                                    </StackPanel>
+                                </Flyout>
+                            </Button.Flyout>
+                        </Button>
+                        <Button Content="Map" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}">
+                            <Button.Flyout>
+                                <Flyout>
+                                    <StackPanel>
+                                        <Button Content="Load map" Click="OnLoadMapClicked" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"/>
+                                        <Button Content="Add"                                             Click="addPairsCity"
+                                                IsEnabled="{Binding Isenablechange}"
+                                                Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
+                                                >
+                                        </Button>
+                                        <Button Content="Remove"                                             Click="removePairsCity" IsEnabled="{Binding Isenablechange}"
+                                                Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
+                                                >
+                                        </Button>
+                                    </StackPanel>
+                                </Flyout>
+                            </Button.Flyout>
+                        </Button>
+                        <Button Content="Traveler" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}">
+                            <Button.Flyout>
+                                <Flyout>
+                                    <StackPanel>
+                                        <Button Content="Get Route" Click="Plan_Route_create" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"/>
+                                        <Button Content="Clear" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"                                             Click="Clear_Route"
+                                                >
+                                        </Button>
 
-                    </WrapPanel>
+                                    </StackPanel>
+                                </Flyout>
+                            </Button.Flyout>
+                        </Button>
+
+
+                        <Button Content="Color" HorizontalAlignment="Right" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}">
+                            <Button.Flyout>
+                                <Flyout>
+                                    <StackPanel>
+                                        <Button Content="White" Click="SetWhite" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"/>
+                                        <Button Content="Dark" Click="SetDark" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"/>
+                                        <Button Content="Red" Click="SetRed" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"/>
+                                        <Button Content="Blue" Click="SetBlue" Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"/>
+
+                                    </StackPanel>
+                                </Flyout>
+                            </Button.Flyout>
+                        </Button>
+                    </DockPanel>
                 </Border>
 
-                <Border Width="330" BorderBrush="#ffffff" BorderThickness="1" DockPanel.Dock="Left">
-                    <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
+                <Border Width="330" BorderBrush="{Binding ExternalColor}" BorderThickness="1" DockPanel.Dock="Left">
+                    <Border BorderBrush="{Binding InsideColor}" BorderThickness="1" Margin="1" Background="{Binding BorderColor}">
                         <DockPanel VerticalAlignment="Stretch"
                                    HorizontalAlignment="Left"
                                    LastChildFill="False"
@@ -40,42 +94,42 @@
                                    >
 
                             <StackPanel DockPanel.Dock="Top" Margin="10 2 0 0 " HorizontalAlignment="Left">
-                                <TextBlock HorizontalAlignment="Left" Margin="0 5 0 0" FontSize="16" >Name</TextBlock>
-                                <TextBox  Width="300" Height="30" FontSize="15" Watermark="e.g Andrey|Yarik" Margin="0 5 0 0" Name="name" Text="{Binding Loaded_name}"></TextBox>
+                                <TextBlock HorizontalAlignment="Left" Margin="0 5 0 0" FontSize="16" Foreground="{Binding FontColor}" >Name</TextBlock>
+                                <TextBox  Foreground="{Binding FontColor}" Width="300" Height="30" FontSize="15" Watermark="e.g Andrey|Yarik" Margin="0 5 0 0" Name="name" Text="{Binding Loaded_name}" Background="{Binding ExternalColor}"></TextBox>
 
-                                <TextBlock HorizontalAlignment="Left" Margin="0 15 0 0" FontSize="16">CurrentCity</TextBlock>
-                                <TextBox  Width="300" Height="30" FontSize="15" Watermark="e.g Kyiv|Odesa" Margin="0 5 0 0" Name="currentCity" Text="{Binding Loaded_current_city}" ></TextBox>
+                                <TextBlock Foreground="{Binding FontColor}" HorizontalAlignment="Left" Margin="0 15 0 0" FontSize="16">CurrentCity</TextBlock>
+                                <TextBox  Foreground="{Binding FontColor}" Width="300" Height="30" FontSize="15" Watermark="e.g Kyiv|Odesa" Margin="0 5 0 0" Name="currentCity" Text="{Binding Loaded_current_city}" Background="{Binding ExternalColor}" ></TextBox>
 
-                                <TextBlock HorizontalAlignment="Left" Width="105" Margin="0 15 0 0" FontSize="16">DestinationCity</TextBlock>
-                                <TextBox Width="300" Height="30" FontSize="15" Watermark="e.g Warsaw|Lviv" Margin="0 5 0 0" Name="distinationCity" Text="{Binding Loaded_destination}" ></TextBox>
+                                <TextBlock Foreground="{Binding FontColor}" HorizontalAlignment="Left" Width="105" Margin="0 15 0 0" FontSize="16">DestinationCity</TextBlock>
+                                <TextBox Foreground="{Binding FontColor}" Width="300" Height="30" FontSize="15" Watermark="e.g Warsaw|Lviv" Margin="0 5 0 0" Name="distinationCity" Text="{Binding Loaded_destination}" Background="{Binding ExternalColor}" ></TextBox>
 
                             </StackPanel>
 
-                            <Border BorderBrush="#808080" BorderThickness="1" DockPanel.Dock="Top"  Margin="0 15 0 0">
+                            <Border BorderBrush="{Binding InsideColor}" BorderThickness="1" DockPanel.Dock="Top"  Margin="0 15 0 0">
                             </Border>
-                            <Border BorderBrush="#ffffff" BorderThickness="1" Background="#C0C0C0" DockPanel.Dock="Top" Margin="0 0 0 15"></Border>
+                            <Border BorderBrush="{Binding ExternalColor}" BorderThickness="1" Background="{Binding BorderColor}" DockPanel.Dock="Top" Margin="0 0 0 15"></Border>
 
-                            <TextBlock DockPanel.Dock="Top" Margin="5 2 5 10 " FontSize="24">Traveler Info</TextBlock>
+                            <TextBlock DockPanel.Dock="Top" Margin="5 2 5 10 " FontSize="24" Foreground="{Binding FontColor}">Traveler Info</TextBlock>
 
                             <ScrollViewer DockPanel.Dock="Top" MinHeight="120" MaxWidth="290" MaxHeight="360">
 
-                                <Border BorderBrush="#ffffff" BorderThickness="1">
-                                    <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
-                                        <StackPanel  Margin="0 0 0 0 " Background="#ffffff" HorizontalAlignment="Stretch"
+                                <Border BorderBrush="{Binding ExternalColor}" BorderThickness="1">
+                                    <Border BorderBrush="{Binding InsideColor}" BorderThickness="1" Margin="1" Background="{Binding BorderColor}">
+                                        <StackPanel  Margin="0 0 0 0 " Background="{Binding ExternalColor}" HorizontalAlignment="Stretch"
                                                      >
 
-                                            <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Info_data}">
+                                            <TextBlock  Foreground="{Binding FontColor}" Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Info_data}">
                                             </TextBlock>
-                                            <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding OurcurrentCity}">
+                                            <TextBlock  Foreground="{Binding FontColor}" Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding OurcurrentCity}">
                                             </TextBlock>
 
-                                            <TextBlock  Margin="0 30 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding OurDistant}">
+                                            <TextBlock  Foreground="{Binding FontColor}" Margin="0 30 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding OurDistant}">
 
                                             </TextBlock>
                                             <!-- <TextBlock  Margin="0 10 0 0" FontSize="24" TextWrapping="Wrap" TextAlignment="Left">
                                             ЗАТЫЧКИ
                                             </TextBlock> -->
-                                            <TextBlock Margin="0 30 0 00" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Info_km}">
+                                            <TextBlock Foreground="{Binding FontColor}" Margin="0 30 0 00" FontSize="24" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Info_km}">
 
                                             </TextBlock>
 
@@ -97,11 +151,12 @@
                                         FontWeight="UltraLight"
                                         IsEnabled="{Binding Ismapcorrect}"
                                         Click="Plan_Route_create"
+                                        Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
                                         >
 
                                     <StackPanel
                                         Orientation="Horizontal">
-                                        <TextBlock>Get Route</TextBlock>
+                                        <TextBlock Foreground="{Binding FontColor}">Get Route</TextBlock>
                                         <Image Source="\Assets\calculator.png" Height="40" Margin="10 0 0 0" />
                                     </StackPanel>
                                 </Button>
@@ -114,8 +169,8 @@
 
 
                 <!-- сделано вроде -->
-                <Border BorderBrush="#ffffff" BorderThickness="1" DockPanel.Dock="Right">
-                    <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
+                <Border BorderBrush="{Binding ExternalColor}" BorderThickness="1" DockPanel.Dock="Right">
+                    <Border BorderBrush="{Binding InsideColor}" BorderThickness="1" Margin="1" Background="{Binding BorderColor}">
                         <DockPanel VerticalAlignment="Stretch"
                                    HorizontalAlignment="Center"
                                    LastChildFill="False"
@@ -127,11 +182,12 @@
                                                                            HorizontalContentAlignment="Center"
                                                                            Width="90"
                                                                            Click="SaveInfo" IsEnabled="{Binding Enable_toSave}"
+                                                                           Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
                                                                            >
 
                                     <StackPanel>
                                         <Image Source="\Assets\save.png" Height="55" HorizontalAlignment="Left" />
-                                        <TextBlock >Save</TextBlock>
+                                        <TextBlock HorizontalAlignment="Center">Save</TextBlock>
                                     </StackPanel>
 
                                 </Button>
@@ -140,7 +196,8 @@
                                 <Button                                    HorizontalAlignment="Center"
                                                                            HorizontalContentAlignment="Center"
                                                                            Width="90" Margin="0 10 0 0"
-                                                                           Click="LoadInfo">
+                                                                           Click="LoadInfo"
+                                                                           Background="{Binding ExternalColor}" Foreground="{Binding FontColor}">
                                     <StackPanel>
                                         <Image Source="\Assets\Windows_95_FOLDER.png" Height="55" HorizontalAlignment="Left" />
                                         <TextBlock HorizontalAlignment="Center" FontSize="12" >Load</TextBlock>
@@ -156,7 +213,8 @@
                                     <Button                                     HorizontalAlignment="Center"
                                                                                 HorizontalContentAlignment="Center"
                                                                                 Width="90"
-                                                                                Click="Clear_Route">
+                                                                                Click="Clear_Route"
+                                                                                Background="{Binding ExternalColor}" Foreground="{Binding FontColor}">
                                         <StackPanel>
                                             <Image Source="\Assets\trashicon-removebg-preview.png" Height="55" HorizontalAlignment="Left" />
                                             <TextBlock HorizontalAlignment="Center" FontSize="12">Clear</TextBlock>
@@ -173,6 +231,7 @@
                                         VerticalContentAlignment="Center"
                                         HorizontalAlignment="Stretch"
                                         Click="exit"
+                                        Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
 
                                         ></Button>
                             </StackPanel>
@@ -184,15 +243,15 @@
 
                 </Border>
 
-                <Border BorderBrush="#ffffff" BorderThickness="1">
-                    <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
+                <Border BorderBrush="{Binding ExternalColor}" BorderThickness="1">
+                    <Border BorderBrush="{Binding InsideColor}" BorderThickness="1" Margin="1" Background="{Binding BorderColor}">
                         <DockPanel VerticalAlignment="Stretch"
                                    HorizontalAlignment="Stretch"
                                    LastChildFill="false"
                                    >
                             <StackPanel DockPanel.Dock="Top" >
                                 <StackPanel Margin="0 5 0 0" Grid.Row="1" Grid.Column="0" Orientation="Horizontal" HorizontalAlignment="Center">
-                                    <TextBlock FontSize="45" HorizontalAlignment="Center">Map info</TextBlock>
+                                    <TextBlock Foreground="{Binding FontColor}" FontSize="45" HorizontalAlignment="Center">Map info</TextBlock>
                                     <Image Source="\Assets\mapcard.png" Height="55" Width="70"></Image>
 
                                 </StackPanel>
@@ -200,12 +259,12 @@
                                       >
 
                                     <ScrollViewer  Width="550" Height="290" Margin="0 10 0 0" Grid.Column="0" Grid.Row="0" HorizontalAlignment="Center" Grid.ColumnSpan="2"  >
-                                        <Border BorderBrush="#ffffff" BorderThickness="1">
-                                            <Border BorderBrush="#808080" BorderThickness="1" Margin="1" Background="#C0C0C0">
-                                                <StackPanel  Margin="0 0 0 0 " Background="#ffffff"
+                                        <Border BorderBrush="{Binding ExternalColor}" BorderThickness="1">
+                                            <Border BorderBrush="{Binding InsideColor}" BorderThickness="1" Margin="1" Background="{Binding BorderColor}">
+                                                <StackPanel  Margin="0 0 0 0 " Background="{Binding ExternalColor}"
                                                              >
 
-                                                    <TextBlock  Margin="0 0 0 0" FontSize="40" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Available_cities}" >
+                                                    <TextBlock  Background="{Binding ExternalColor}" Foreground="{Binding FontColor}" Margin="0 0 0 0" FontSize="40" TextWrapping="Wrap" TextAlignment="Left" Text="{Binding Available_cities}" >
 
 
 
@@ -216,12 +275,12 @@
                                     </ScrollViewer>
 
                                     <StackPanel Margin="0 -8 -100 0" Grid.Row="1" Grid.Column="0">
-                                        <TextBlock  Margin="0 30 0 0" Width="300">First city</TextBlock>
-                                        <TextBox Width="300" Height="30" FontSize="15" Name="addPairs"></TextBox>
-                                        <TextBlock Margin="0 15 0 0" Width="300">Second city</TextBlock>
-                                        <TextBox Width="300" Height="30" FontSize="15" Name="addpairsSecond"></TextBox>
-                                        <TextBlock  Margin="0 15 0 0" Width="300">distant</TextBlock>
-                                        <TextBox Width="300" Height="30" FontSize="15" Name="addpairsKm"></TextBox>
+                                        <TextBlock Foreground="{Binding FontColor}" Margin="0 30 0 0" Width="300">First city</TextBlock>
+                                        <TextBox Background="{Binding ExternalColor}" Foreground="{Binding FontColor}" Width="300" Height="30" FontSize="15" Name="addPairs"></TextBox>
+                                        <TextBlock Foreground="{Binding FontColor}" Margin="0 15 0 0" Width="300">Second city</TextBlock>
+                                        <TextBox Background="{Binding ExternalColor}" Foreground="{Binding FontColor}" Width="300" Height="30" FontSize="15" Name="addpairsSecond"></TextBox>
+                                        <TextBlock Foreground="{Binding FontColor}"  Margin="0 15 0 0" Width="300">distant</TextBlock>
+                                        <TextBox Background="{Binding ExternalColor}" Foreground="{Binding FontColor}" Width="300" Height="30" FontSize="15" Name="addpairsKm"></TextBox>
                                     </StackPanel>
 
                                     <StackPanel Margin="0 5 30 0" Grid.Row="1" Grid.Column="1">
@@ -235,6 +294,7 @@
                                             HorizontalAlignment="Stretch"
                                             Click="OnLoadMapClicked"
                                             Name="LoadedMap"
+                                            Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
 
                                             ><StackPanel
                                                 Orientation="Horizontal">
@@ -250,10 +310,11 @@
                                             HorizontalAlignment="Stretch"
                                             Click="addPairsCity"
                                             IsEnabled="{Binding Isenablechange}"
+                                            Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
 
                                             >                                    <StackPanel
                                                 Orientation="Horizontal">
-                                                <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" >ADD</TextBlock>
+                                                <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" >Add</TextBlock>
                                                 <Image Source="\Assets\canvas.png" Height="50" Margin="10 0 0 0" />
                                             </StackPanel>
                                         </Button>
@@ -266,6 +327,7 @@
                                             VerticalContentAlignment="Center"
                                             HorizontalAlignment="Stretch"
                                             Click="removePairsCity" IsEnabled="{Binding Isenablechange}"
+                                            Background="{Binding ExternalColor}" Foreground="{Binding FontColor}"
                                             ><StackPanel
                                                 Orientation="Horizontal">
                                                 <TextBlock FontSize="23" HorizontalAlignment="Center" VerticalAlignment="Center" >Remove</TextBlock>
@@ -279,9 +341,9 @@
 
 
                             <StackPanel DockPanel.Dock="Bottom" HorizontalAlignment="Stretch" >
-                                <Border BorderBrush="#808080" BorderThickness="1"  Margin="1">
-                                    <Border BorderBrush="#C0C0C0" BorderThickness="1" Background="#ffff">
-                                        <TextBlock  FontSize="26"  HorizontalAlignment="Center" VerticalAlignment="Stretch" Text="{Binding ErrorHandler}"></TextBlock>
+                                <Border BorderBrush="{Binding InsideColor}" BorderThickness="1"  Margin="1">
+                                    <Border BorderBrush="{Binding BorderColor}" BorderThickness="1" Background="{Binding ExternalColor}">
+                                        <TextBlock  FontSize="26"  HorizontalAlignment="Center" VerticalAlignment="Stretch" Text="{Binding ErrorHandler}" Foreground="{Binding FontColor}"></TextBlock>
 
                                     </Border>
                                 </Border>
