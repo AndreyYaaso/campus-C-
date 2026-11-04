@@ -1,0 +1,13 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="SmartTravelPlanner.Views.ErrorDialog"
+        Title="Confirm"
+        Width="300" Height="75"
+        WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="10" Spacing="16">
+        <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Spacing="8" Background="{Binding ExternalColor}">
+            <TextBlock FontSize="15" x:Name="MessageText" />
+            <Button Content="Ok" Click="OnYesClick" />
+        </StackPanel>
+    </StackPanel>
+</Window>
