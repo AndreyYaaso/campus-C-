@@ -12,4 +12,5 @@ VALUES
  ('Kars','Ultimate Life Form and Pillar Man with extreme regeneration and durability','tankman' ),
  ('Silver Chariot','Very fast and powerfull crusaders','dps' ),
  ('Sticky Fingers','Close-range Stand that creates zippers','dps' ),
+('King Crimsan','the ability to erase time for up to around ten seconds as well as see into the future using its sub-ability, Epitaph','tankman'),
 ('Killer Queen', 'Close-range Stand capable of turning any touched object into a lethal bomb', 'dps');

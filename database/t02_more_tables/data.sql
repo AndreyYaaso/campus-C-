@@ -9,9 +9,10 @@ VALUES
 ('zipper-shield','defense'),
 ('rapid-slash','attack'),
 ('life-creation','defense'),
+('epitafia','defense'),
 ('space-erasure','attack');
 
--- скорее всего тоже переделаю
+-- скорее всего тоже переделаю вставить доп
 
 INSERT INTO heroes_powers(hero_id, power_id, power_points)
 VALUES
@@ -22,6 +23,8 @@ VALUES
 ((SELECT id FROM heroes WHERE name = 'Gold Experience'), (SELECT id FROM powers WHERE name = 'life-creation'), 100),
 ((SELECT id FROM heroes WHERE name = 'The World'),       (SELECT id FROM powers WHERE name = 'time-stop'),      89),
 ((SELECT id FROM heroes WHERE name = 'The Hand'),        (SELECT id FROM powers WHERE name = 'space-erasure'),  90),
+((SELECT id FROM heroes WHERE name = 'King Crimsan'),    (SELECT id FROM powers WHERE name = 'bloody fist'),  90),
+((SELECT id FROM heroes WHERE name = 'King Crimsan'),    (SELECT id FROM powers WHERE name = 'epitafia'),  120),
 ((SELECT id FROM heroes WHERE name = 'Sticky Fingers'),  (SELECT id FROM powers WHERE name = 'zipper-shield'),  75);
 
 INSERT INTO races(name)
@@ -40,7 +43,7 @@ WHERE name IN ('Dio', 'Kars');
 
 UPDATE heroes
 SET race_id = (SELECT id FROM races WHERE name = 'Stand')
-WHERE name IN ('Crazy Diamond', 'Star Platinum', 'Gold Experience', 'The World','The Hand', 'Silver Chariot', 'Sticky Fingers', 'Killer Queen');
+WHERE name IN ('Crazy Diamond', 'Star Platinum', 'Gold Experience', 'The World','The Hand', 'Silver Chariot', 'Sticky Fingers', 'Killer Queen', 'King Crimsan');
 
 
 INSERT INTO teams(name)
@@ -51,7 +54,7 @@ VALUES
 ('PillarMan');
 
 
--- мб переделаю
+-- мб переделаю вставить доп
 
 INSERT INTO heroes_teams(hero_id, team_id)
 VALUES
@@ -67,4 +70,9 @@ VALUES
 ((SELECT id FROM heroes WHERE name = 'The Hand'),   (SELECT id FROM teams WHERE name = 'Evil Stands')),
 ((SELECT id FROM heroes WHERE name = 'Silver Chariot'),   (SELECT id FROM teams WHERE name = 'Hydra')),
 ((SELECT id FROM heroes WHERE name = 'Sticky Fingers'),   (SELECT id FROM teams WHERE name = 'Hydra')),
+
+((SELECT id FROM heroes WHERE name = 'King Crimsan'),   (SELECT id FROM teams WHERE name = 'Evil Hydra')),
+((SELECT id FROM heroes WHERE name = 'King Crimsan'),   (SELECT id FROM teams WHERE name = 'Evil Stands')),
+
+
 ((SELECT id FROM heroes WHERE name = 'Killer Queen'),   (SELECT id FROM teams WHERE name = 'Evil Stands'));
