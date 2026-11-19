@@ -1,0 +1,4 @@
+"name","description","recomend","danger_level","count(threat_id)","avg(reliability_rating)","sum(resolved)"
+D4C,move between univers,Deploy Requiem Stand Arrow,high,1,9.0000,1
+King Crimson,cuts out 10 second,Deploy Requiem Stand Arrow | Target the Stand user directly,high,2,9.0000,2
+The World,time stop for 9 second,Deploy UV radiation lamps | distance over 2 meters,high,2,8.0000,2
