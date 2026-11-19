@@ -68,11 +68,12 @@ VALUES
 ((SELECT id FROM heroes WHERE name = 'Gold Experience'),   (SELECT id FROM teams WHERE name = 'Hydra')),
 ((SELECT id FROM heroes WHERE name = 'The World'),   (SELECT id FROM teams WHERE name = 'Evil Stands')),
 ((SELECT id FROM heroes WHERE name = 'The Hand'),   (SELECT id FROM teams WHERE name = 'Evil Stands')),
+((SELECT id FROM heroes WHERE name = 'The Hand'),     (SELECT id FROM teams WHERE name = 'Hydra')),
 ((SELECT id FROM heroes WHERE name = 'Silver Chariot'),   (SELECT id FROM teams WHERE name = 'Hydra')),
 ((SELECT id FROM heroes WHERE name = 'Sticky Fingers'),   (SELECT id FROM teams WHERE name = 'Hydra')),
 
-((SELECT id FROM heroes WHERE name = 'King Crimsan'),   (SELECT id FROM teams WHERE name = 'Evil Hydra')),
-((SELECT id FROM heroes WHERE name = 'King Crimsan'),   (SELECT id FROM teams WHERE name = 'Evil Stands')),
+((SELECT id FROM heroes WHERE name = 'King Crimsan'),   (SELECT id FROM teams WHERE name = 'Hydra')),
+((SELECT id FROM heroes WHERE name = 'King Crimsan'),   (SELECT id FROM teams WHERE name = 'Avengers')),
 
-
-((SELECT id FROM heroes WHERE name = 'Killer Queen'),   (SELECT id FROM teams WHERE name = 'Evil Stands'));
+((SELECT id FROM heroes WHERE name = 'Killer Queen'), (SELECT id FROM teams WHERE name = 'Hydra')),
+((SELECT id FROM heroes WHERE name = 'Killer Queen'),   (SELECT id FROM teams WHERE name = 'Avengers'));

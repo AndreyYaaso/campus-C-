@@ -25,7 +25,7 @@ from heroes
     inner JOIN heroes_teams ON heroes.id = heroes_teams.hero_id
     inner JOIN teams ON heroes_teams.team_id  = teams.id 
     GROUP BY heroes.id, heroes.name
-    HAVING COUNT(DISTINCT heroes_teams.team_id) = 1 AND MAX(teams.name) = 'avengers'
+    HAVING COUNT(DISTINCT heroes_teams.team_id) = 1 AND MAX(teams.name) = 'Avengers'
     order by sum(heroes_powers.power_points) desc, heroes.id asc;
 
 SELECT teams.name, sum(heroes_powers.power_points) as sum

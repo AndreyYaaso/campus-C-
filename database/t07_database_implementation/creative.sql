@@ -27,15 +27,12 @@ CREATE TABLE IF NOT EXISTS reports
     recomend_id INT not null,
     Report_Date Date not null,
     resolved BOOLEAN NOT NULL DEFAULT FALSE,
+    INDEX report_data (Report_Date),
     FOREIGN KEY (informant_id)  REFERENCES info(id) ON DELETE CASCADE,
     FOREIGN KEY (recomend_id)  REFERENCES recomend(id) ON DELETE CASCADE,
     FOREIGN KEY (threat_id)  REFERENCES threats(id) ON DELETE CASCADE
 );
 
-create index report_data ON reports (Report_Date);
-create index reliability_idx ON info (reliability_rating);
-create index affiliation_idx ON info (affiliation);
-create index danger_level_index ON threats (danger_level);
 
 --  заполняю
 

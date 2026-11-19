@@ -20,7 +20,7 @@ CREATE TABLE IF NOT EXISTS races(
 );
 
 ALTER TABLE heroes
-    ADD race_id int,
+    ADD IF NOT EXISTS race_id int,
     ADD CONSTRAINT race_id
     FOREIGN KEY (race_id)
     REFERENCES races(id)
